@@ -35,6 +35,7 @@ const SETTINGS = {
         title: 'Sound delay', icon: 'TIMER', subtitle: 'Shows the video later, for headphones or a TV whose sound is late',
         choices: [0, 50, 100, 150, 200, 250, 300, 350, 400, 450, 500].map(ms => [String(ms), ms ? `${ms} ms` : 'None'])
     },
+    '120hz': { title: '120 Hz', icon: 'SLOW_MOTION_VIDEO', subtitle: 'Smoother menus. Needs a restart', restart: true },
     jit: { title: 'JIT', icon: 'SPEEDOMETER', subtitle: 'Needs a restart', restart: true }
 };
 
