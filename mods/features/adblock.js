@@ -6,6 +6,7 @@ import { timelyAction, longPressData, MenuServiceItemRenderer, ShelfRenderer, Ti
 import { findFeedbackToken } from '../utils/innerTubeCalls.js';
 import { PatchSettings } from '../ui/customYTSettings.js';
 import { t } from 'i18next';
+import { relatedVideosHidden, updateRelatedVideos } from '../ui/relatedVideos.js';
 
 /**
  * This is a minimal reimplementation of the following uBlock Origin rule:
@@ -153,6 +154,13 @@ JSON.parse = function () {
           }
         }
       }
+    }
+
+    // Without the list Down has nowhere to go, so the controls stay. They move
+    // to where it was, see relatedVideos.js.
+    if (r?.contents?.singleColumnWatchNextResults) {
+      if (relatedVideosHidden()) delete r.contents.singleColumnWatchNextResults.pivot;
+      updateRelatedVideos();
     }
 
     if (r?.contents?.singleColumnWatchNextResults?.pivot?.sectionListRenderer) {
