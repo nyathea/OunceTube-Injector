@@ -45,4 +45,6 @@ function disableWhosWatching(value) {
     }
 }
 
-disableWhosWatching(configRead('enableWhoIsWatchingMenu'));
+// On the first start YouTube has not stored what this reads, and the error would
+// stop all that comes after it.
+try { disableWhosWatching(configRead('enableWhoIsWatchingMenu')); } catch (e) { console.info('TizenTube: no startup screens stored yet'); }

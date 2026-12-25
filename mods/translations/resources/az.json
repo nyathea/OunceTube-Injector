@@ -165,7 +165,7 @@
                     },
                     "launchToOnStartup": {
                         "title": "Başlanğıc səhifəsi",
-                        "subtitle": "TizenTube başlayanda açılacaq standart səhifəni seç"
+                        "subtitle": "OunceTube başlayanda açılacaq standart səhifəni seç"
                     },
                     "categories": {
                         "search": "Axtarış",
@@ -235,9 +235,9 @@
             }
         },
         "ttSettings": {
-            "title": "TizenTube parametrləri",
-            "madeByText": "Reis Can (reisxd) tərəfindən ❤️ ilə hazırlanıb",
-            "summary": "TizenTube parametrlərini aç"
+            "title": "OunceTube parametrləri",
+            "madeByText": "TizenTube by Reis Can (reisxd), OunceTube by nyathea",
+            "summary": "OunceTube parametrlərini aç"
         },
         "supportTT": {
             "title": "TizenTube tətbiqinə dəstək ol",
@@ -253,8 +253,8 @@
         }
     },
     "welcomeMsg": {
-        "title": "TizenTube tətbiqinə xoş gəlmisən",
-        "subtitle": "Parametrlərə keç və “TizenTube parametrləri” bölməsini seç."
+        "title": "OunceTube tətbiqinə xoş gəlmisən",
+        "subtitle": "Parametrlərə keç və “OunceTube parametrləri” bölməsini seç."
     },
     "sponsorblock": {
         "segments": {
@@ -285,7 +285,7 @@
         "pictureInPicture": "Şəkil içində şəkil",
         "previous": "Əvvəlkinə keç",
         "next": "Növbətiyə keç",
-        "withTizenTube": "TizenTube ilə",
+        "withTizenTube": "OunceTube ilə",
         "share": {
             "title": "Paylaşma",
             "button": "Paylaş",

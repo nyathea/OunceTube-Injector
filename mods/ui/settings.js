@@ -1,10 +1,20 @@
 import { configRead } from '../config.js';
 import { showModal, buttonItem, overlayPanelItemListRenderer, scrollPaneRenderer, overlayMessageRenderer, QrCodeRenderer } from './ytUI.js';
-import qrcode from 'qrcode-npm';
+import qrImage from './qrImage.js';
 import { t } from 'i18next';
+import { ounceTubeValues, ounceTubeRow } from './ounceTube.js';
 import resolveCommand from '../resolveCommand.js';
 
+// Each is drawn when its page opens. All at once, before the settings opened, took seconds.
 const qrcodes = {};
+
+function qrCodePage(name, link) {
+    if (!qrcodes[name]) qrcodes[name] = qrImage(link);
+    return overlayPanelItemListRenderer([
+        overlayMessageRenderer(t('settings.options.socialMedia.qrCodeScanMessage', { name })),
+        QrCodeRenderer(qrcodes[name])
+    ]);
+}
 
 export default function modernUI(update, parameters) {
     const settings = [
@@ -63,15 +73,6 @@ export default function modernUI(update, parameters) {
                     link: 'https://github.com/sponsors/reisxd',
                 }
             ].map((option) => {
-                if (!qrcodes[option.name]) {
-                    const qr = qrcode.qrcode(6, 'H');
-                    qr.addData(option.link);
-                    qr.make();
-
-                    const qrDataImgTag = qr.createImgTag(8, 8);
-                    const qrDataUrl = qrDataImgTag.match(/src="([^"]+)"/)[1];
-                    qrcodes[option.name] = qrDataUrl;
-                }
                 return {
                     name: option.name,
                     icon: 'OPEN_IN_NEW',
@@ -79,10 +80,7 @@ export default function modernUI(update, parameters) {
                     options: {
                         title: option.name,
                         subtitle: option.link,
-                        content: overlayPanelItemListRenderer([
-                            overlayMessageRenderer(t('settings.options.socialMedia.qrCodeScanMessage', { name: option.name })),
-                            QrCodeRenderer(qrcodes[option.name])
-                        ])
+                        hasQrCode: true
                     }
                 }
             })
@@ -216,7 +214,7 @@ export default function modernUI(update, parameters) {
                     name: t('settings.options.dearrow.options.enableDA'),
 
                     icon: 'VISIBILITY_OFF',
-                    value: 'enableDeArrow'
+                    value: 'deArrow'
                 },
                 {
                     name: t('settings.options.dearrow.options.enableDAThumbnails'),
@@ -230,6 +228,7 @@ export default function modernUI(update, parameters) {
             icon: 'SETTINGS',
             value: null,
             options: [
+                { ounceTube: 'jit' },
                 {
                     name: t('settings.options.misc.options.endScreenCards'),
 
@@ -336,6 +335,8 @@ export default function modernUI(update, parameters) {
                 subtitle: t('settings.options.videoPlayer.subtitle')
             },
             options: [
+                { ounceTube: 'max_quality_docked' },
+                { ounceTube: 'sound_delay' },
                 {
                     name: t('settings.options.videoPlayer.options.patching.title'),
                     icon: 'SETTINGS',
@@ -378,25 +379,6 @@ export default function modernUI(update, parameters) {
                             value: 'enableSwapMPWithPIP'
                         }
                     ]
-                },
-                {
-                    name: t('settings.options.videoPlayer.options.preferredVideoQuality.title'),
-                    icon: 'VIDEO_QUALITY',
-                    value: null,
-                    menuId: 'tt-preferred-video-quality',
-                    menuHeader: {
-                        title: t('settings.options.videoPlayer.options.preferredVideoQuality.title'),
-                        subtitle: t('settings.options.videoPlayer.options.preferredVideoQuality.subtitle')
-                    },
-                    options:
-                        ['Auto', '2160p', '1440p', '1080p', '720p', '480p', '360p', '240p', '144p'].map((quality) => {
-                            return {
-                                name: quality === 'Auto' ? t('settings.options.videoPlayer.options.qualityAuto') : quality,
-                                key: 'preferredVideoQuality',
-                                value: quality.toLowerCase()
-                            }
-                        })
-
                 },
                 {
                     name: t('settings.options.videoPlayer.options.speedSettings.title'),
@@ -872,7 +854,7 @@ export function optionShow(parameters, update) {
                 title: option.title,
                 subtitle: option.subtitle
             },
-            option.content,
+            option.hasQrCode ? qrCodePage(option.title, option.subtitle) : option.content,
             'tt-settings-support',
             false
         );
@@ -932,8 +914,21 @@ export function optionShow(parameters, update) {
     } else {
         // New handling for boolean-based options (like subtitle localization)
         let index = 0;
+        const ounceTube = parameters.options.some(option => option?.ounceTube) ? ounceTubeValues() : null;
         for (const option of parameters.options) {
             if (!option) continue;
+            if (option.ounceTube) {
+                // Outside of OunceTube there are none.
+                if (ounceTube) {
+                    buttons.push(ounceTubeRow(option.ounceTube, index, ounceTube, {
+                        options: parameters.options,
+                        menuId: parameters.menuId,
+                        menuHeader: parameters.menuHeader
+                    }));
+                    index++;
+                }
+                continue;
+            }
             if (option.compactLinkRenderer) {
                 buttons.push(option);
                 index++;

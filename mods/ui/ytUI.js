@@ -119,6 +119,13 @@ function overlayPanelItemListRenderer(items, selectedIndex) {
     }
 };
 
+// Shorts opens no page either, and was taken for Search.
+export function guideItemId(item) {
+    const endpoint = item.guideEntryRenderer?.navigationEndpoint;
+    return endpoint?.browseEndpoint?.browseId || (endpoint?.searchEndpoint && 'search') || (endpoint?.reelWatchEndpoint && 'shorts')
+        || item.guideEntryRenderer?.icon?.iconType;
+}
+
 function buttonItem(title, icon, commands) {
     const button = {
         compactLinkRenderer: {

@@ -145,7 +145,7 @@
                     },
                     "launchToOnStartup": {
                         "title": "Startside ved Opstart",
-                        "subtitle": "Vælg den standardside, TizenTube åbner ved opstart"
+                        "subtitle": "Vælg den standardside, OunceTube åbner ved opstart"
                     },
                     "sortSubscriptionsByAlphabet": "Sort Subscriptions Alphabetically",
                     "categories": {
@@ -235,9 +235,9 @@
             }
         },
         "ttSettings": {
-            "title": "TizenTube-indstillinger",
-            "madeByText": "Lavet af Reis Can (reisxd) med ❤️",
-            "summary": "Åbn TizenTube-indstillinger"
+            "title": "OunceTube-indstillinger",
+            "madeByText": "TizenTube by Reis Can (reisxd), OunceTube by nyathea",
+            "summary": "Åbn OunceTube-indstillinger"
         },
         "supportTT": {
             "title": "Støt TizenTube",
@@ -253,8 +253,8 @@
         }
     },
     "welcomeMsg": {
-        "title": "Velkommen til TizenTube",
-        "subtitle": "Gå til indstillinger, og klik på TizenTube-indstillinger for at åbne indstillingerne."
+        "title": "Velkommen til OunceTube",
+        "subtitle": "Gå til indstillinger, og klik på OunceTube-indstillinger for at åbne indstillingerne."
     },
     "sponsorblock": {
         "segments": {
@@ -285,7 +285,7 @@
         "pictureInPicture": "Picture in Picture",
         "previous": "Previous",
         "next": "Next",
-        "withTizenTube": "with TizenTube",
+        "withTizenTube": "with OunceTube",
         "share": {
             "title": "Share",
             "button": "Share",

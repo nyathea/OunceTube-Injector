@@ -235,9 +235,9 @@
             }
         },
         "ttSettings": {
-            "title": "ТизенТубе подешавања",
-            "madeByText": "Аутор: Реис Цан (reisxd) уз ❤️",
-            "summary": "Отвори ТизенТубе подешавања"
+            "title": "OunceTube подешавања",
+            "madeByText": "TizenTube by Reis Can (reisxd), OunceTube by nyathea",
+            "summary": "Отвори OunceTube подешавања"
         },
         "supportTT": {
             "title": "Подржи ТизенТубе",
@@ -253,8 +253,8 @@
         }
     },
     "welcomeMsg": {
-        "title": "Добродошли у ТизенТубе",
-        "subtitle": "Идите у подешавања и кликните на 'ТизенТубе подешавања' за конфигурацију."
+        "title": "Добродошли у OunceTube",
+        "subtitle": "Идите у подешавања и кликните на 'OunceTube подешавања' за конфигурацију."
     },
     "sponsorblock": {
         "segments": {
@@ -285,7 +285,7 @@
         "pictureInPicture": "Picture in Picture",
         "previous": "Previous",
         "next": "Next",
-        "withTizenTube": "with TizenTube",
+        "withTizenTube": "with OunceTube",
         "share": {
             "title": "Share",
             "button": "Share",

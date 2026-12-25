@@ -145,7 +145,7 @@
                     },
                     "launchToOnStartup": {
                         "title": "Página de inicio al arrancar",
-                        "subtitle": "Elige la página predeterminada que abrirá TizenTube al iniciar"
+                        "subtitle": "Elige la página predeterminada que abrirá OunceTube al iniciar"
                     },
                     "sortSubscriptionsByAlphabet": "Sort Subscriptions Alphabetically",
                     "categories": {
@@ -235,9 +235,9 @@
             }
         },
         "ttSettings": {
-            "title": "Configuración de TizenTube",
-            "madeByText": "Hecho por Reis Can (reisxd) con ❤️",
-            "summary": "Abrir configuración de TizenTube"
+            "title": "Configuración de OunceTube",
+            "madeByText": "TizenTube by Reis Can (reisxd), OunceTube by nyathea",
+            "summary": "Abrir configuración de OunceTube"
         },
         "supportTT": {
             "title": "Apoya a TizenTube",
@@ -253,8 +253,8 @@
         }
     },
     "welcomeMsg": {
-        "title": "Bienvenido a TizenTube",
-        "subtitle": "Ve a ajustes y haz clic en Configuración de TizenTube para ajustarla."
+        "title": "Bienvenido a OunceTube",
+        "subtitle": "Ve a ajustes y haz clic en Configuración de OunceTube para ajustarla."
     },
     "sponsorblock": {
         "segments": {
@@ -285,7 +285,7 @@
         "pictureInPicture": "Picture in Picture",
         "previous": "Previous",
         "next": "Next",
-        "withTizenTube": "with TizenTube",
+        "withTizenTube": "with OunceTube",
         "share": {
             "title": "Share",
             "button": "Share",

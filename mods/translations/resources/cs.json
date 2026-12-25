@@ -145,7 +145,7 @@
                     },
                     "launchToOnStartup": {
                         "title": "Spustit Na při Startu",
-                        "subtitle": "Zvolte výchozí stránku, na kterou TizenTube přejde při spuštění"
+                        "subtitle": "Zvolte výchozí stránku, na kterou OunceTube přejde při spuštění"
                     },
                     "sortSubscriptionsByAlphabet": "Seřadit Odběry Abecedně",
                     "disableChannelsOnSidebar": "Zakázat Kanály v Postranním Panelu",
@@ -235,9 +235,9 @@
             }
         },
         "ttSettings": {
-            "title": "Nastavení TizenTube",
-            "madeByText": "Vytvořil Reis Can (reisxd) s ❤️",
-            "summary": "Otevřít TizenTube Nastavení"
+            "title": "Nastavení OunceTube",
+            "madeByText": "TizenTube by Reis Can (reisxd), OunceTube by nyathea",
+            "summary": "Otevřít OunceTube Nastavení"
         },
         "supportTT": {
             "title": "Podpořte TizenTube",
@@ -253,8 +253,8 @@
         }
     },
     "welcomeMsg": {
-        "title": "Vítejte v TizenTube",
-        "subtitle": "Pro nastavení přejděte na sekci nastavení a klikněte na Nastavení TizenTube."
+        "title": "Vítejte v OunceTube",
+        "subtitle": "Pro nastavení přejděte na sekci nastavení a klikněte na Nastavení OunceTube."
     },
     "sponsorblock": {
         "segments": {
@@ -285,7 +285,7 @@
         "pictureInPicture": "Picture in Picture",
         "previous": "Previous",
         "next": "Next",
-        "withTizenTube": "with TizenTube",
+        "withTizenTube": "with OunceTube",
         "share": {
             "title": "Share",
             "button": "Share",

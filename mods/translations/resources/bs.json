@@ -145,7 +145,7 @@
                     },
                     "launchToOnStartup": {
                         "title": "Početna stranica pri pokretanju",
-                        "subtitle": "Odaberite zadanu stranicu koja se otvara pri pokretanju TizenTube-a"
+                        "subtitle": "Odaberite zadanu stranicu koja se otvara pri pokretanju OunceTube-a"
                     },
                     "sortSubscriptionsByAlphabet": "Sortiraj pretplate abecedno",
                     "disableChannelsOnSidebar": "Onemogući kanale na bočnoj traci",
@@ -235,9 +235,9 @@
             }
         },
         "ttSettings": {
-            "title": "TizenTube postavke",
-            "madeByText": "Autor: Reis Can (reisxd) sa ❤️",
-            "summary": "Otvori TizenTube postavke"
+            "title": "OunceTube postavke",
+            "madeByText": "TizenTube by Reis Can (reisxd), OunceTube by nyathea",
+            "summary": "Otvori OunceTube postavke"
         },
         "supportTT": {
             "title": "Podrži TizenTube",
@@ -253,8 +253,8 @@
         }
     },
     "welcomeMsg": {
-        "title": "Dobrodošli u TizenTube",
-        "subtitle": "Idite u postavke i kliknite na 'TizenTube postavke' za konfiguraciju."
+        "title": "Dobrodošli u OunceTube",
+        "subtitle": "Idite u postavke i kliknite na 'OunceTube postavke' za konfiguraciju."
     },
     "sponsorblock": {
         "segments": {
@@ -285,7 +285,7 @@
         "pictureInPicture": "Picture in Picture",
         "previous": "Previous",
         "next": "Next",
-        "withTizenTube": "with TizenTube",
+        "withTizenTube": "with OunceTube",
         "share": {
             "title": "Share",
             "button": "Share",

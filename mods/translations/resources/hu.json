@@ -145,7 +145,7 @@
                     },
                     "launchToOnStartup": {
                         "title": "Kiválasztott kezdőoldal indításkor",
-                        "subtitle": "Válaszd ki azt az oldalt, amit a TizenTube nyit meg indításkor"
+                        "subtitle": "Válaszd ki azt az oldalt, amit a OunceTube nyit meg indításkor"
                     },
                     "categories": {
                         "search": "Search",
@@ -235,9 +235,9 @@
             }
         },
         "ttSettings": {
-            "title": "TizenTube beállítások",
-            "madeByText": "Készítette: Reis Can (reisxd) csupa ❤️-vel",
-            "summary": "Nyisd meg a TizenTube beállításokat"
+            "title": "OunceTube beállítások",
+            "madeByText": "TizenTube by Reis Can (reisxd), OunceTube by nyathea",
+            "summary": "Nyisd meg a OunceTube beállításokat"
         },
         "supportTT": {
             "title": "Támogasd a TizenTube-ot",
@@ -253,8 +253,8 @@
         }
     },
     "welcomeMsg": {
-        "title": "Üdvözöl a TizenTube!",
-        "subtitle": "A testreszabáshoz navigálj a TizenTube beállításokra"
+        "title": "Üdvözöl a OunceTube!",
+        "subtitle": "A testreszabáshoz navigálj a OunceTube beállításokra"
     },
     "sponsorblock": {
         "segments": {
@@ -285,7 +285,7 @@
         "pictureInPicture": "Picture in Picture",
         "previous": "Previous",
         "next": "Next",
-        "withTizenTube": "with TizenTube",
+        "withTizenTube": "with OunceTube",
         "share": {
             "title": "Share",
             "button": "Share",

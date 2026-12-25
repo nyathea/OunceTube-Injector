@@ -145,7 +145,7 @@
                     },
                     "launchToOnStartup": {
                         "title": "Aloitussivu käynnistyksessä",
-                        "subtitle": "Valitse oletussivu, johon TizenTube avautuu käynnistyksessä"
+                        "subtitle": "Valitse oletussivu, johon OunceTube avautuu käynnistyksessä"
                     },
                     "categories": {
                         "search": "Search",
@@ -235,9 +235,9 @@
             }
         },
         "ttSettings": {
-            "title": "TizenTube-asetukset",
-            "madeByText": "Tekijä Reis Can (reisxd) ❤️",
-            "summary": "Avaa TizenTube-asetukset"
+            "title": "OunceTube-asetukset",
+            "madeByText": "TizenTube by Reis Can (reisxd), OunceTube by nyathea",
+            "summary": "Avaa OunceTube-asetukset"
         },
         "supportTT": {
             "title": "Tue TizenTubea",
@@ -253,8 +253,8 @@
         }
     },
     "welcomeMsg": {
-        "title": "Tervetuloa TizenTubeen",
-        "subtitle": "Siirry asetuksiin ja avaa TizenTube-asetukset."
+        "title": "Tervetuloa OunceTubeen",
+        "subtitle": "Siirry asetuksiin ja avaa OunceTube-asetukset."
     },
     "sponsorblock": {
         "segments": {
@@ -285,7 +285,7 @@
         "pictureInPicture": "Picture in Picture",
         "previous": "Previous",
         "next": "Next",
-        "withTizenTube": "with TizenTube",
+        "withTizenTube": "with OunceTube",
         "share": {
             "title": "Share",
             "button": "Share",

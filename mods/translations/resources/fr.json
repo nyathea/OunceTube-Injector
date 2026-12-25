@@ -154,7 +154,7 @@
                     },
                     "launchToOnStartup": {
                         "title": "Page de lancement au démarrage",
-                        "subtitle": "Choisissez la page par défaut sur laquelle TizenTube s'ouvre au démarrage"
+                        "subtitle": "Choisissez la page par défaut sur laquelle OunceTube s'ouvre au démarrage"
                     },
                     "categories": {
                         "search": "Recherche",
@@ -238,9 +238,9 @@
             }
         },
         "ttSettings": {
-            "title": "Paramètres de TizenTube",
-            "madeByText": "Réalisé par Reis Can (reisxd) avec ❤️",
-            "summary": "Ouvrir les paramètres de TizenTube"
+            "title": "Paramètres de OunceTube",
+            "madeByText": "TizenTube by Reis Can (reisxd), OunceTube by nyathea",
+            "summary": "Ouvrir les paramètres de OunceTube"
         },
         "supportTT": {
             "title": "Soutenir TizenTube",
@@ -256,8 +256,8 @@
         }
     },
     "welcomeMsg": {
-        "title": "Bienvenue dans TizenTube",
-        "subtitle": "Rendez-vous dans les paramètres et cliquez sur « Paramètres de TizenTube »."
+        "title": "Bienvenue dans OunceTube",
+        "subtitle": "Rendez-vous dans les paramètres et cliquez sur « Paramètres de OunceTube »."
     },
     "sponsorblock": {
         "segments": {
@@ -288,7 +288,7 @@
         "pictureInPicture": "Incrustation d'image",
         "previous": "Précédent",
         "next": "Suivant",
-        "withTizenTube": "avec TizenTube",
+        "withTizenTube": "avec OunceTube",
         "share": {
             "title": "Partager",
             "button": "Partager",

@@ -1,12 +1,14 @@
 import { configWrite, configRead } from './config.js';
 import { enablePip } from './features/pictureInPicture.js';
 import modernUI, { optionShow } from './ui/settings.js';
+import ounceTube from './ui/ounceTube.js';
+import { exitNow } from './ui/exitPrompt.js';
 import { speedSettings } from './ui/speedUI.js';
 import { showToast, buttonItem, showModal, QrCodeRenderer, overlayPanelItemListRenderer, overlayMessageRenderer } from './ui/ytUI.js';
 import checkForUpdates from './features/updater.js';
 import { t } from 'i18next';
 import { requestNextAndNavigateChannel, getFeedbackPanelTokens, sendFeedbackToken } from './utils/innerTubeCalls.js';
-import qrcode from 'qrcode-npm';
+import qrImage from './ui/qrImage.js';
 import showGuideSettings from './ui/sidebarModification.js';
 
 export default function resolveCommand(cmd, _) {
@@ -212,6 +214,12 @@ function customAction(action, parameters) {
 
             document.querySelector('video').currentTime = parameters.time;
             break;
+        case 'OUNCETUBE':
+            ounceTube(parameters);
+            break;
+        case 'OUNCETUBE_EXIT':
+            exitNow();
+            break;
         case 'TT_SETTINGS_SHOW':
             modernUI();
             break;
@@ -236,15 +244,15 @@ function customAction(action, parameters) {
             window.h5vcc.tizentube.EnterPIP();
             break;
         case 'SHOW_TOAST':
-            showToast('TizenTube', parameters);
+            showToast('OunceTube', parameters);
             break;
         case 'ADD_TO_QUEUE':
             window.queuedVideos.videos.push(parameters);
-            showToast('TizenTube', t('toasts.videoAddedToQueue'));
+            showToast('OunceTube', t('toasts.videoAddedToQueue'));
             break;
         case 'CLEAR_QUEUE':
             window.queuedVideos.videos = [];
-            showToast('TizenTube', t('toasts.videoQueueCleared'));
+            showToast('OunceTube', t('toasts.videoQueueCleared'));
             break;
         case 'CHECK_FOR_UPDATES':
             checkForUpdates(true);
@@ -266,7 +274,7 @@ function customAction(action, parameters) {
                             signal: 'POPUP_BACK'
                         }
                     });
-                    showToast('TizenTube', t('toasts.feedbackSent'));
+                    showToast('OunceTube', t('toasts.feedbackSent'));
                 })
                 .catch(err => console.error('TizenTube: failed to send feedback:', err));
             break;
@@ -276,12 +284,7 @@ function customAction(action, parameters) {
             const videoId = videoData.video_id;
             const shareUrl = `https://www.youtube.com/watch?v=${videoId}`;
 
-            const qr = qrcode.qrcode(6, 'H');
-            qr.addData(shareUrl);
-            qr.make();
-
-            const qrDataImgTag = qr.createImgTag(8, 8);
-            const qrDataUrl = qrDataImgTag.match(/src="([^"]+)"/)[1];
+            const qrDataUrl = qrImage(shareUrl);
 
             showModal({
                 title: t('player.share.title'),

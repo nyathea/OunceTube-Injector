@@ -1,3 +1,19 @@
+# OunceTube Injector
+
+This is [TizenTube](https://github.com/reisxd/TizenTube) by Reis Can and contributors, changed for
+[OunceTube](https://github.com/nyathea/ouncetube), YouTube for the Switch 2. OunceTube builds `mods` and
+runs it in YouTube's page. What is different since TizenTube 1.15.2:
+
+- The settings are OunceTube's: highest quality when docked and sound delay are in Video Player Settings,
+  in place of Preferred Video Quality, and JIT is in Miscellaneous Settings.
+- \+ asks before OunceTube closes.
+- DeArrow works, without titles or thumbnails that change in front of you. It is off at first.
+- QR codes show in Cobalt, and the settings open quickly.
+- No blank rows when Shorts are hidden, and Shorts and Search in the sidebar are apart.
+- Fixes for HQ thumbnails in search, shrunk thumbnails, and an error at the first start.
+
+The rest of this page is TizenTube's.
+
 # ▶️ TizenTube
 <p align="center">
     <img width="600px" src=".github/assets/TizenTube Standalone Banner.png">

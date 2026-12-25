@@ -10,6 +10,8 @@ import './translations/index.js'
 import "./domrect-polyfill";
 import "./features/adblock.js";
 import "./features/sponsorblock.js";
+import "./features/deArrow.js";
+import "./ui/exitPrompt.js";
 import "./ui/ui.js";
 import "./ui/speedUI.js";
 import "./ui/theme.js";
@@ -19,7 +21,6 @@ import "./features/moreSubtitles.js";
 import "./features/captionStylePersistence.js";
 import "./features/updater.js";
 import "./features/pictureInPicture.js";
-import "./features/preferredVideoQuality.js";
 import "./features/videoQueuing.js";
 import "./features/enableFeatures.js";
 import "./ui/customUI.js";

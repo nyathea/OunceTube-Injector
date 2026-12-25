@@ -235,9 +235,9 @@
             }
         },
         "ttSettings": {
-            "title": "TizenTube إعدادات",
-            "madeByText": "تم تطويره بواسطة Reis Can (reisxd) مع ❤️",
-            "summary": "فتح إعدادات TizenTube"
+            "title": "OunceTube إعدادات",
+            "madeByText": "TizenTube by Reis Can (reisxd), OunceTube by nyathea",
+            "summary": "فتح إعدادات OunceTube"
         },
         "supportTT": {
             "title": "دعم TizenTube",
@@ -253,8 +253,8 @@
         }
     },
     "welcomeMsg": {
-        "title": "مرحبًا بك في TizenTube",
-        "subtitle": "انتقل إلى الإعدادات واضغط على إعدادات TizenTube."
+        "title": "مرحبًا بك في OunceTube",
+        "subtitle": "انتقل إلى الإعدادات واضغط على إعدادات OunceTube."
     },
     "sponsorblock": {
         "segments": {
@@ -285,7 +285,7 @@
         "pictureInPicture": "Picture in Picture",
         "previous": "Previous",
         "next": "Next",
-        "withTizenTube": "with TizenTube",
+        "withTizenTube": "with OunceTube",
         "share": {
             "title": "Share",
             "button": "Share",

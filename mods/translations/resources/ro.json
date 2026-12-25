@@ -147,7 +147,7 @@
                     },
                     "launchToOnStartup": {
                         "title": "Deschidere la pornire",
-                        "subtitle": "Alege pagina implicită pe care TizenTube o deschide la pornire"
+                        "subtitle": "Alege pagina implicită pe care OunceTube o deschide la pornire"
                     },
                     "sortSubscriptionsByAlphabet": "Sortează abonamentele în ordine alfabetică",
                     "disableChannelsOnSidebar": "Dezactivează canalele din bara laterală",
@@ -237,9 +237,9 @@
             }
         },
         "ttSettings": {
-            "title": "Setări TizenTube",
-            "madeByText": "Creat de Reis Can (reisxd), traducători: Alin (palincat), Vuzzy cu ❤️",
-            "summary": "Deschide setările TizenTube"
+            "title": "Setări OunceTube",
+            "madeByText": "TizenTube by Reis Can (reisxd), OunceTube by nyathea",
+            "summary": "Deschide setările OunceTube"
         },
         "supportTT": {
             "title": "Susține TizenTube",
@@ -255,8 +255,8 @@
         }
     },
     "welcomeMsg": {
-        "title": "Bine ai venit la TizenTube",
-        "subtitle": "Mergi la setări și dă click pe Setările TizenTube pentru opțiuni."
+        "title": "Bine ai venit la OunceTube",
+        "subtitle": "Mergi la setări și dă click pe Setările OunceTube pentru opțiuni."
     },
     "sponsorblock": {
         "segments": {
@@ -287,7 +287,7 @@
         "pictureInPicture": "Picture in Picture",
         "previous": "Previous",
         "next": "Next",
-        "withTizenTube": "with TizenTube",
+        "withTizenTube": "with OunceTube",
         "share": {
             "title": "Share",
             "button": "Share",

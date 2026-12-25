@@ -151,7 +151,7 @@
                     },
                     "launchToOnStartup": {
                         "title": "Сторінка запуску",
-                        "subtitle": "Виберіть сторінку, яка відкриватиметься під час запуску TizenTube"
+                        "subtitle": "Виберіть сторінку, яка відкриватиметься під час запуску OunceTube"
                     },
                     "categories": {
                         "search": "Пошук",
@@ -235,9 +235,9 @@
             }
         },
         "ttSettings": {
-            "title": "Налаштування TizenTube",
-            "madeByText": "Створено Reis Can (reisxd) з ❤️",
-            "summary": "Відкрити налаштування TizenTube"
+            "title": "Налаштування OunceTube",
+            "madeByText": "TizenTube by Reis Can (reisxd), OunceTube by nyathea",
+            "summary": "Відкрити налаштування OunceTube"
         },
         "supportTT": {
             "title": "Підтримати TizenTube",
@@ -253,8 +253,8 @@
         }
     },
     "welcomeMsg": {
-        "title": "Ласкаво просимо до TizenTube",
-        "subtitle": "Перейдіть у налаштування та натисніть «Налаштування TizenTube»."
+        "title": "Ласкаво просимо до OunceTube",
+        "subtitle": "Перейдіть у налаштування та натисніть «Налаштування OunceTube»."
     },
     "sponsorblock": {
         "segments": {
@@ -285,7 +285,7 @@
         "pictureInPicture": "Картинка в картинці (PiP)",
         "previous": "Попереднє відео",
         "next": "Наступне відео",
-        "withTizenTube": "з TizenTube",
+        "withTizenTube": "з OunceTube",
         "share": {
             "title": "Поділитися",
             "button": "Поділитися",

@@ -1,6 +1,6 @@
 import { configChangeEmitter, configRead, configWrite } from "../config.js";
 import getCommandExecutor from "./customCommandExecution.js";
-import { GuideEntryRenderer } from "./ytUI.js";
+import { guideItemId, GuideEntryRenderer } from "./ytUI.js";
 
 const origParse = JSON.parse;
 JSON.parse = function () {
@@ -12,8 +12,7 @@ JSON.parse = function () {
         for (const item of guideSection.items) {
             // Not every guide item is a guideEntryRenderer: a throw here would fail
             // the caller's JSON.parse and lose the whole guide response.
-            const itemOrder = item.guideEntryRenderer?.navigationEndpoint?.browseEndpoint?.browseId
-                || (item.guideEntryRenderer?.navigationEndpoint?.searchEndpoint && 'search');
+            const itemOrder = guideItemId(item);
             if (itemOrder && !order.some(orderItem =>
                 (typeof orderItem === 'object' ? orderItem.browseId : orderItem) === itemOrder)) {
                 order.push(itemOrder);
@@ -27,12 +26,8 @@ JSON.parse = function () {
         if (r.items && Array.isArray(r.items) && r.items[0].guideSectionRenderer) {
             const order = [];
             for (const item of r.items[0].guideSectionRenderer.items) {
-                const browseId = item.guideEntryRenderer?.navigationEndpoint?.browseEndpoint?.browseId;
-                if (browseId) {
-                    order.push(browseId);
-                } else if (item.guideEntryRenderer?.navigationEndpoint?.searchEndpoint) {
-                    order.push('search');
-                }
+                const id = guideItemId(item);
+                if (id) order.push(id);
             }
             configWrite('sidebarContentsOrder', order);
         }
@@ -63,10 +58,7 @@ JSON.parse = function () {
             const placed = new Set();
             for (const orderItem of order) {
                 const browseId = typeof orderItem === 'object' ? orderItem.browseId : orderItem;
-                const index = copiedItems.findIndex(item => {
-                    const itemBrowseId = item.guideEntryRenderer?.navigationEndpoint?.browseEndpoint?.browseId;
-                    return itemBrowseId === browseId || (browseId === 'search' && item.guideEntryRenderer?.navigationEndpoint?.searchEndpoint);
-                });
+                const index = copiedItems.findIndex(item => guideItemId(item) === browseId);
                 if (index !== -1) {
                     orderedItems.push(copiedItems[index]);
                     placed.add(index);
@@ -95,9 +87,7 @@ JSON.parse = function () {
                 const item = section.items[j].guideEntryRenderer;
                 if (!item) continue;
                 if ((disabledSidebarContents?.length &&
-                    disabledSidebarContents.includes(item.navigationEndpoint?.browseEndpoint ?
-                        item.navigationEndpoint.browseEndpoint.browseId :
-                        'search'))
+                    disabledSidebarContents.includes(guideItemId(section.items[j])))
                     || (disableChannelsOnSidebar && item?.thumbnail)) {
                     section.items.splice(j, 1);
                     j--;

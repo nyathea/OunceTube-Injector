@@ -145,7 +145,7 @@
                     },
                     "launchToOnStartup": {
                         "title": "Pradinis puslapis paleidžiant",
-                        "subtitle": "Pasirinkite numatytąjį puslapį, kurį „TizenTube“ atidarys paleidimo metu"
+                        "subtitle": "Pasirinkite numatytąjį puslapį, kurį „OunceTube“ atidarys paleidimo metu"
                     },
                     "sortSubscriptionsByAlphabet": "Rūšiuoti prenumeratas abėcėlės tvarka",
                     "categories": {
@@ -235,9 +235,9 @@
             }
         },
         "ttSettings": {
-            "title": "„TizenTube“ nustatymai",
-            "madeByText": "Sukūrta Reis Can (reisxd) su ❤️",
-            "summary": "Atidaryti „TizenTube“ nustatymus"
+            "title": "„OunceTube“ nustatymai",
+            "madeByText": "TizenTube by Reis Can (reisxd), OunceTube by nyathea",
+            "summary": "Atidaryti „OunceTube“ nustatymus"
         },
         "supportTT": {
             "title": "Paremkite „TizenTube“",
@@ -253,8 +253,8 @@
         }
     },
     "welcomeMsg": {
-        "title": "Sveiki! Čia – „TizenTube“",
-        "subtitle": "Eikite į nustatymus ir pasirinkite „„TizenTube“ nustatymai“, jei norite juos keisti."
+        "title": "Sveiki! Čia – „OunceTube“",
+        "subtitle": "Eikite į nustatymus ir pasirinkite „„OunceTube“ nustatymai“, jei norite juos keisti."
     },
     "sponsorblock": {
         "segments": {
@@ -285,7 +285,7 @@
         "pictureInPicture": "Picture in Picture",
         "previous": "Previous",
         "next": "Next",
-        "withTizenTube": "with TizenTube",
+        "withTizenTube": "with OunceTube",
         "share": {
             "title": "Share",
             "button": "Share",

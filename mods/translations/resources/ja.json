@@ -165,7 +165,7 @@
                     },
                     "launchToOnStartup": {
                         "title": "起動時に開くページ",
-                        "subtitle": "TizenTube の起動時にデフォルトで表示するページを選択してください"
+                        "subtitle": "OunceTube の起動時にデフォルトで表示するページを選択してください"
                     },
                     "categories": {
                         "search": "検索",
@@ -235,9 +235,9 @@
             }
         },
         "ttSettings": {
-            "title": "TizenTube の設定",
-            "madeByText": "Made by Reis Can (reisxd) with ❤️",
-            "summary": "TizenTube の設定を開きます"
+            "title": "OunceTube の設定",
+            "madeByText": "TizenTube by Reis Can (reisxd), OunceTube by nyathea",
+            "summary": "OunceTube の設定を開きます"
         },
         "supportTT": {
             "title": "TizenTube をサポート",
@@ -253,8 +253,8 @@
         }
     },
     "welcomeMsg": {
-        "title": "TizenTube へようこそ",
-        "subtitle": "設定画面から「TizenTube の設定」を選択して設定を行ってください。"
+        "title": "OunceTube へようこそ",
+        "subtitle": "設定画面から「OunceTube の設定」を選択して設定を行ってください。"
     },
     "sponsorblock": {
         "segments": {
@@ -285,7 +285,7 @@
         "pictureInPicture": "ピクチャーインピクチャー",
         "previous": "前へ",
         "next": "次へ",
-        "withTizenTube": "with TizenTube",
+        "withTizenTube": "with OunceTube",
         "share": {
             "title": "共有",
             "button": "共有",

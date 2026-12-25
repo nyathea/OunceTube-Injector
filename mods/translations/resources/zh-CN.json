@@ -165,7 +165,7 @@
                     },
                     "launchToOnStartup": {
                         "title": "启动页面",
-                        "subtitle": "选择 TizenTube 启动时默认打开的页面"
+                        "subtitle": "选择 OunceTube 启动时默认打开的页面"
                     },
                     "categories": {
                         "search": "搜索",
@@ -235,9 +235,9 @@
             }
         },
         "ttSettings": {
-            "title": "TizenTube 设置",
-            "madeByText": "由 Reis Can（reisxd）用 ❤️ 制作",
-            "summary": "打开 TizenTube 设置"
+            "title": "OunceTube 设置",
+            "madeByText": "TizenTube by Reis Can (reisxd), OunceTube by nyathea",
+            "summary": "打开 OunceTube 设置"
         },
         "supportTT": {
             "title": "支持 TizenTube",
@@ -253,8 +253,8 @@
         }
     },
     "welcomeMsg": {
-        "title": "欢迎使用 TizenTube",
-        "subtitle": "请前往设置，点击“TizenTube 设置”进行配置。"
+        "title": "欢迎使用 OunceTube",
+        "subtitle": "请前往设置，点击“OunceTube 设置”进行配置。"
     },
     "sponsorblock": {
         "segments": {
@@ -285,7 +285,7 @@
         "pictureInPicture": "画中画",
         "previous": "上一个",
         "next": "下一个",
-        "withTizenTube": "使用 TizenTube",
+        "withTizenTube": "使用 OunceTube",
         "share": {
             "title": "分享",
             "button": "分享",

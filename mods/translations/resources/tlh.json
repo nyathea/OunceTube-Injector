@@ -235,9 +235,9 @@
             }
         },
         "ttSettings": {
-            "title": "TizenTube choHtaHghach",
-            "madeByText": "Reis Can (reisxd) bang ❤️",
-            "summary": "TizenTube choHtaHghach yIpoS"
+            "title": "OunceTube choHtaHghach",
+            "madeByText": "TizenTube by Reis Can (reisxd), OunceTube by nyathea",
+            "summary": "OunceTube choHtaHghach yIpoS"
         },
         "supportTT": {
             "title": "TizenTube yIQah",
@@ -253,7 +253,7 @@
         }
     },
     "welcomeMsg": {
-        "title": "TizenTube-Daq yI'el!",
+        "title": "OunceTube-Daq yI'el!",
         "subtitle": "choHtaHghach yInuqlI'!"
     },
     "sponsorblock": {
@@ -285,7 +285,7 @@
         "pictureInPicture": "Picture in Picture",
         "previous": "Previous",
         "next": "Next",
-        "withTizenTube": "with TizenTube",
+        "withTizenTube": "with OunceTube",
         "share": {
             "title": "Share",
             "button": "Share",

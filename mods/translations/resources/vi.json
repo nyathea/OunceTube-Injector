@@ -146,7 +146,7 @@
                     },
                     "launchToOnStartup": {
                         "title": "Trang khởi động",
-                        "subtitle": "Chọn trang mặc định mà TizenTube sẽ mở khi khởi động"
+                        "subtitle": "Chọn trang mặc định mà OunceTube sẽ mở khi khởi động"
                     },
                     "sortSubscriptionsByAlphabet": "Sắp xếp các kênh đăng ký theo bảng chữ cái",
                     "disableChannelsOnSidebar": "Ẩn kênh khỏi thanh điều hướng",
@@ -236,9 +236,9 @@
             }
         },
         "ttSettings": {
-            "title": "Cài đặt TizenTube",
-            "madeByText": "Được tạo bởi Reis Can (reisxd) ❤️",
-            "summary": "Mở Cài đặt TizenTube"
+            "title": "Cài đặt OunceTube",
+            "madeByText": "TizenTube by Reis Can (reisxd), OunceTube by nyathea",
+            "summary": "Mở Cài đặt OunceTube"
         },
         "supportTT": {
             "title": "Ủng hộ TizenTube",
@@ -254,8 +254,8 @@
         }
     },
     "welcomeMsg": {
-        "title": "Chào mừng đến với TizenTube",
-        "subtitle": "Vào mục Cài đặt và nhấp vào Cài đặt TizenTube để tùy chỉnh."
+        "title": "Chào mừng đến với OunceTube",
+        "subtitle": "Vào mục Cài đặt và nhấp vào Cài đặt OunceTube để tùy chỉnh."
     },
     "sponsorblock": {
         "segments": {
@@ -286,7 +286,7 @@
         "pictureInPicture": "Picture-in-Picture",
         "previous": "Trước",
         "next": "Tiếp",
-        "withTizenTube": "với TizenTube",
+        "withTizenTube": "với OunceTube",
         "share": {
             "title": "Chia sẻ",
             "button": "Chia sẻ",
