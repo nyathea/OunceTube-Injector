@@ -6,11 +6,7 @@
         "options": {
             "socialMedia": {
                 "title": "Odkazy sociálních sítí",
-                "qrCodeScanMessage": "Můžete navštívit stránku {{name}} naskenováním QR kódu níže.",
-                "announcements": "Announcements",
-                "group": "Group",
-                "website": "Website",
-                "githubSponsors": "GitHub Sponsors"
+                "qrCodeScanMessage": "Můžete navštívit stránku {{name}} naskenováním QR kódu níže."
             },
             "adBlock": "Blokovač reklam",
             "sponsorblock": {
@@ -46,21 +42,10 @@
                     "endScreenCards": "Skrývat karty na konci videí",
                     "youThereRenderer": "Povolit obrazovku 'Stále se díváte?'",
                     "paidPromoOverlay": "Zobrazovat zprávu 'Obsahuje placenou propagaci'",
-                    "whosWatching": {
-                        "title": "Nabídka 'Kdo se dívá?'",
-                        "options": {
-                            "enableWW": "Povolit Nabídku 'Kdo se dívá?'",
-                            "permaEnableWW": "Trvale Povolit Nabídku 'Kdo se dívá?'",
-                            "enableWWOnExit": "Povolit Nabídku 'Kdo se dívá?' při Ukončení Aplikace"
-                        }
-                    },
-                    "fixUI": "Opravit UI",
                     "hqThumbnails": "Povolit Miniatury Videí Ve Vysoké Kvalitě",
                     "longPress": "Povolit Akce Dlouhého Stisknutí",
                     "shorts": "Povolit Shorts",
                     "videoPreviews": "Povolit Náhledy Videí",
-                    "ttWelcomeMsg": "Zobrazovat Uvítací Zprávu TT",
-                    "guestSignInReminder": "Zobrazovat Připomenutí Přihlášení Hosta",
                     "reloadHomeOnStartup": "Znovu Načíst Domovskou Stránku při Spuštění"
                 }
             },
@@ -84,7 +69,6 @@
                             "showSuperThxBtn": "Zobrazovat Tlačítko Super Thanks",
                             "showSpeedCtrlBtn": "Zobrazovat Tlačítko Ovládání Rychlosti",
                             "addMPBtn": "Zobrazovat Tlačítko Mini Přehrávače",
-                            "swapMPWithPIP": "Zaměnit Tlačítko Mini Přehrávače za Tlačítko PiP",
                             "showAIAskBtn": "Show Ask Button"
                         }
                     },
@@ -96,16 +80,11 @@
                         "title": "Kroky Nastavení Rychlosti",
                         "subtitle": "Nastavte kroky pro úpravy rychlosti přehrávání videa"
                     },
-                    "preferredVideoCodec": {
-                        "title": "Preferovaný Kodek Videa",
-                        "subtitle": "Zvolte preferovaný kodek videa pro přehrávání"
-                    },
                     "afr": "Automatická Frekvence Snímků",
                     "afrPauseDuration": {
                         "title": "Doba Pauzy při Automatické Frekvenci Snímků",
                         "subtitle": "Nastavte dobu (v sekundách) pro pozastavení přehrávání videa při úpravě frekvence snímků"
                     },
-                    "codecAny": "Any",
                     "qualityAuto": "Auto",
                     "hideRelatedVideosPlayer": "Hide Related Videos"
                 }
@@ -123,20 +102,6 @@
                                 "subtitle": "Nastavte procentuální práh pro skrývání zhlédnutých videí"
                             },
                             "setPagesToHideWatchedVideos": "Nastavit Stránky pro Skrývání Zhlédnutých Videí"
-                        }
-                    },
-                    "screenDimming": {
-                        "title": "Stmívání Obrazovky",
-                        "options": {
-                            "enableScreenDimming": "Povolit Stmívání Obrazovky",
-                            "dimmingTimeout": {
-                                "title": "Prodleva Stmívání",
-                                "subtitle": "Nastavte prodlevu nečinnosti (v sekundách) před ztmavením obrazovky"
-                            },
-                            "dimmingOpacity": {
-                                "title": "Průhlednost Stmívání",
-                                "subtitle": "Nastavte úroveň průhlednosti pro stmívání obrazovky"
-                            }
                         }
                     },
                     "disableSidebarContents": {
@@ -251,10 +216,6 @@
                 "6": "- Sponzoři GitHub: https://github.com/sponsors/reisxd"
             }
         }
-    },
-    "welcomeMsg": {
-        "title": "Vítejte v OunceTube",
-        "subtitle": "Pro nastavení přejděte na sekci nastavení a klikněte na Nastavení OunceTube."
     },
     "sponsorblock": {
         "segments": {

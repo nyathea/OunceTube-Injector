@@ -31,10 +31,6 @@ const SETTINGS = {
         title: 'Highest quality (Docked Only)', icon: 'VIDEO_QUALITY', subtitle: 'Handheld always has up to 1080p',
         choices: [['2160', '4K'], ['1440', '1440p'], ['1080', '1080p'], ['720', '720p'], ['480', '480p']]
     },
-    sound_delay: {
-        title: 'Sound delay', icon: 'TIMER', subtitle: 'Shows the video later, for headphones or a TV whose sound is late',
-        choices: [0, 50, 100, 150, 200, 250, 300, 350, 400, 450, 500].map(ms => [String(ms), ms ? `${ms} ms` : 'None'])
-    },
     '120hz': { title: '120 Hz', icon: 'SLOW_MOTION_VIDEO', subtitle: 'Smoother menus. Needs a restart', restart: true },
     jit: { title: 'JIT', icon: 'SPEEDOMETER', subtitle: 'Needs a restart', restart: true }
 };

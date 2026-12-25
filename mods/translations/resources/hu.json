@@ -6,11 +6,7 @@
         "options": {
             "socialMedia": {
                 "title": "Közösségi Média Linkek",
-                "qrCodeScanMessage": "Nyisd meg a(z) {{name}} oldalt a QR kód szkennelésével!",
-                "announcements": "Announcements",
-                "group": "Group",
-                "website": "Website",
-                "githubSponsors": "GitHub Sponsors"
+                "qrCodeScanMessage": "Nyisd meg a(z) {{name}} oldalt a QR kód szkennelésével!"
             },
             "adBlock": "Hirdetésblokkolás",
             "sponsorblock": {
@@ -46,21 +42,10 @@
                     "endScreenCards": "Videó végi ajánlások (záróképernyő) elrejtése",
                     "youThereRenderer": "'Még nézed?...' megjelenítő bekapcsolása",
                     "paidPromoOverlay": "'Fizetett promóciót tartalmaz' üzenet bekapcsolása",
-                    "whosWatching": {
-                        "title": "'Ki nézi?' menü",
-                        "options": {
-                            "enableWW": "'Ki nézi?' menü bekapcsolása",
-                            "permaEnableWW": "'Ki nézi?' menü végleges bekapcsolása",
-                            "enableWWOnExit": "'Ki nézi?' menü bekapcsolása kilépéskor"
-                        }
-                    },
-                    "fixUI": "Felhasználói felület javítása",
                     "hqThumbnails": "Magas minőségű indexképek bekapcsolása",
                     "longPress": "Hosszan lenyomva tartott funkciók",
                     "shorts": "Short-ok bekapcsolása",
                     "videoPreviews": "Videó előnézet kapcsolása",
-                    "ttWelcomeMsg": "TizenTube indítóüzenet megjelenítése",
-                    "guestSignInReminder": "Vendég fiók bejelentkezés emlékeztető megjelenítése",
                     "reloadHomeOnStartup": "Kezdőképernyő újratöltése indításkor"
                 }
             },
@@ -84,8 +69,7 @@
                             "showSuperThxBtn": "Szuperköszönet gomb megjelenítése",
                             "showSpeedCtrlBtn": "Lejátszási sebesség megjelenítése",
                             "showAIAskBtn": "Show Ask Button",
-                            "addMPBtn": "Show Mini Player Button",
-                            "swapMPWithPIP": "Swap Mini Player Button with PiP Button"
+                            "addMPBtn": "Show Mini Player Button"
                         }
                     },
                     "preferredVideoQuality": {
@@ -96,16 +80,11 @@
                         "title": "Sebesség lépésközei",
                         "subtitle": "Adja meg az videólejátszási sebesség választható értékeit"
                     },
-                    "preferredVideoCodec": {
-                        "title": "Preferált videó kódek",
-                        "subtitle": "Válaszd ki a preferált kódeket a lejásztáshoz"
-                    },
                     "afr": "Autómatikus képkockasebesség",
                     "afrPauseDuration": {
                         "title": "Képkockasebesség váltási szünet időtartalma",
                         "subtitle": "Állítsa be a videó lejátszásának szüneteltetési idejét (másodpercben) a képkockasebesség módosításakor"
                     },
-                    "codecAny": "Any",
                     "qualityAuto": "Auto",
                     "hideRelatedVideosPlayer": "Hide Related Videos"
                 }
@@ -123,20 +102,6 @@
                                 "subtitle": "Állítsd be azt az értéket, hogy hány százaléktól számít megtekintettnek a videó"
                             },
                             "setPagesToHideWatchedVideos": "Oldalak beállítása a megtekintett videók elrejtéséhez"
-                        }
-                    },
-                    "screenDimming": {
-                        "title": "Képernyő sötétítése",
-                        "options": {
-                            "enableScreenDimming": "Képernyő sötétítésének bekapcsolása",
-                            "dimmingTimeout": {
-                                "title": "Sötétítés időtúllépése",
-                                "subtitle": "Állítsd be inaktivitási időkorlátot (másodpercben), mielőtt a képernyő elsötétül"
-                            },
-                            "dimmingOpacity": {
-                                "title": "Sötétítés mértéke",
-                                "subtitle": "Állítsd be áttetszőség erősségét"
-                            }
                         }
                     },
                     "disableSidebarContents": {
@@ -251,10 +216,6 @@
                 "6": "- GitHub szponzorok: https://github.com/sponsors/reisxd"
             }
         }
-    },
-    "welcomeMsg": {
-        "title": "Üdvözöl a OunceTube!",
-        "subtitle": "A testreszabáshoz navigálj a OunceTube beállításokra"
     },
     "sponsorblock": {
         "segments": {

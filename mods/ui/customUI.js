@@ -50,11 +50,11 @@ function applyPatches() {
             "button": {
                 "buttonRenderer": ButtonRenderer(
                     false,
-                    configRead('enableSwapMPWithPIP') ? t('player.pictureInPicture') : t('player.miniPlayer'),
+                    t('player.miniPlayer'),
                     'CLEAR_COOKIES',
                     {
                         customAction: {
-                            action: configRead('enableSwapMPWithPIP') ? 'ENTER_PIP' : 'ENTER_MP',
+                            action: 'ENTER_MP',
                         }
                     }
                 )

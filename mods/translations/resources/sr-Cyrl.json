@@ -6,11 +6,7 @@
         "options": {
             "socialMedia": {
                 "title": "Линкови друштвених мрежа",
-                "qrCodeScanMessage": "Можете посетити {{name}} страницу скенирањем QР кода испод.",
-                "announcements": "Announcements",
-                "group": "Group",
-                "website": "Website",
-                "githubSponsors": "GitHub Sponsors"
+                "qrCodeScanMessage": "Можете посетити {{name}} страницу скенирањем QР кода испод."
             },
             "adBlock": "Блокатор реклама",
             "sponsorblock": {
@@ -46,21 +42,10 @@
                     "endScreenCards": "Сакриј завршне картице на екрану",
                     "youThereRenderer": "Омогући прозор 'Да ли сте још увек ту?'",
                     "paidPromoOverlay": "Омогући слој 'Укључује плаћену промоцију'",
-                    "whosWatching": {
-                        "title": "Мени 'Ко гледа?'",
-                        "options": {
-                            "enableWW": "Омогући 'Ко гледа?' мени",
-                            "permaEnableWW": "Трајно омогући 'Ко гледа?' мени",
-                            "enableWWOnExit": "Прикажи 'Ко гледа?' мени при изласку"
-                        }
-                    },
-                    "fixUI": "Поправи кориснички интерфејс (UI)",
                     "hqThumbnails": "Омогући сличице високог квалитета",
                     "longPress": "Омогући радње на дуги притисак",
                     "shorts": "Омогући Схортс видео снимке",
                     "videoPreviews": "Омогући преглед видео снимака",
-                    "ttWelcomeMsg": "Прикажи ТТ поруку добродошлице",
-                    "guestSignInReminder": "Прикажи подсетник за пријаву госта",
                     "reloadHomeOnStartup": "Освежи почетну страницу при покретању"
                 }
             },
@@ -84,7 +69,6 @@
                             "showSuperThxBtn": "Прикажи дугме 'Super Thanks'",
                             "showSpeedCtrlBtn": "Прикажи контроле брзине",
                             "addMPBtn": "Прикажи дугме за мини плејер",
-                            "swapMPWithPIP": "Замени дугме мини плејера са ПиП дугметом",
                             "showAIAskBtn": "Show Ask Button"
                         }
                     },
@@ -96,16 +80,11 @@
                         "title": "Кораци повећања брзине",
                         "subtitle": "Подесите кораке за прилагођавање брзине репродукције"
                     },
-                    "preferredVideoCodec": {
-                        "title": "Жељени видео кодек",
-                        "subtitle": "Изаберите жељени видео кодек за репродукцију"
-                    },
                     "afr": "Аутоматско освежавање (AFR)",
                     "afrPauseDuration": {
                         "title": "Трајање паузе за AFR",
                         "subtitle": "Поставите трајање паузе (у секундама) при прилагођавању брзине освежавања"
                     },
-                    "codecAny": "Any",
                     "qualityAuto": "Auto",
                     "hideRelatedVideosPlayer": "Hide Related Videos"
                 }
@@ -123,20 +102,6 @@
                                 "subtitle": "Поставите проценат након којег се видео сматра одгледаним"
                             },
                             "setPagesToHideWatchedVideos": "Постави странице за скривање одгледаних видео снимака"
-                        }
-                    },
-                    "screenDimming": {
-                        "title": "Затамњивање екрана",
-                        "options": {
-                            "enableScreenDimming": "Омогући затамњивање екрана",
-                            "dimmingTimeout": {
-                                "title": "Време до затамњивања",
-                                "subtitle": "Поставите време неактивности (у секундама) пре затамњивања екрана"
-                            },
-                            "dimmingOpacity": {
-                                "title": "Ниво затамњења",
-                                "subtitle": "Поставите ниво прозирности за затамњивање екрана"
-                            }
                         }
                     },
                     "disableSidebarContents": {
@@ -251,10 +216,6 @@
                 "6": "- GitHub Sponsors: https://github.com/sponsors/reisxd"
             }
         }
-    },
-    "welcomeMsg": {
-        "title": "Добродошли у OunceTube",
-        "subtitle": "Идите у подешавања и кликните на 'OunceTube подешавања' за конфигурацију."
     },
     "sponsorblock": {
         "segments": {

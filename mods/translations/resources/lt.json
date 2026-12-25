@@ -6,11 +6,7 @@
         "options": {
             "socialMedia": {
                 "title": "Socialinių tinklų nuorodos",
-                "qrCodeScanMessage": "Galite apsilankyti puslapyje „{{name}}“ nuskenavę žemiau pateiktą QR kodą.",
-                "announcements": "Announcements",
-                "group": "Group",
-                "website": "Website",
-                "githubSponsors": "GitHub Sponsors"
+                "qrCodeScanMessage": "Galite apsilankyti puslapyje „{{name}}“ nuskenavę žemiau pateiktą QR kodą."
             },
             "adBlock": "Reklamų blokavimas",
             "sponsorblock": {
@@ -46,21 +42,10 @@
                     "endScreenCards": "Slėpti pabaigos užsklandos korteles",
                     "youThereRenderer": "Įjungti „Ar vis dar žiūrite?“ atvaizdavimą",
                     "paidPromoOverlay": "Įjungti „Turi apmokamos reklamos“ perdangą",
-                    "whosWatching": {
-                        "title": "„Kas žiūri?“ meniu",
-                        "options": {
-                            "enableWW": "Įjungti „Kas žiūri?“ meniu",
-                            "permaEnableWW": "Visam laikui įjungti „Kas žiūri?“ meniu",
-                            "enableWWOnExit": "Įjungti „Kas žiūri?“ meniu uždarant programėlę"
-                        }
-                    },
-                    "fixUI": "Taisyti vartotojo sąsają",
                     "hqThumbnails": "Įjungti aukštos kokybės miniatiūras",
                     "longPress": "Įjungti ilgo paspaudimo veiksmus",
                     "shorts": "Įjungti trumpuosius vaizdo įrašus („Shorts“)",
                     "videoPreviews": "Įjungti vaizdo įrašų peržiūras",
-                    "ttWelcomeMsg": "Rodyti „TizenTube“ pasisveikinimą",
-                    "guestSignInReminder": "Rodyti svečio prisijungimo priminimą",
                     "reloadHomeOnStartup": "Atnaujinti pagrindinį puslapį paleidžiant"
                 }
             },
@@ -84,8 +69,7 @@
                             "showSuperThxBtn": "Rodyti mygtuką „Super padėka“",
                             "showSpeedCtrlBtn": "Rodyti greičio valdymo mygtuką",
                             "showAIAskBtn": "Show Ask Button",
-                            "addMPBtn": "Show Mini Player Button",
-                            "swapMPWithPIP": "Swap Mini Player Button with PiP Button"
+                            "addMPBtn": "Show Mini Player Button"
                         }
                     },
                     "preferredVideoQuality": {
@@ -96,16 +80,11 @@
                         "title": "Greičio nustatymų žingsniai",
                         "subtitle": "Nustatykite vaizdo įrašo atkūrimo greičio keitimo žingsnius"
                     },
-                    "preferredVideoCodec": {
-                        "title": "Pageidaujamas vaizdo kodekas",
-                        "subtitle": "Pasirinkite norimą vaizdo kodeką atkūrimui"
-                    },
                     "afr": "Automatinis kadrų dažnis",
                     "afrPauseDuration": {
                         "title": "Automatinio kadrų dažnio pauzės trukmė",
                         "subtitle": "Nustatykite trukmę (sekundėmis), kuriai vaizdo įrašo atkūrimas bus pristabdytas, kai keičiate kadrų dažnį"
                     },
-                    "codecAny": "Any",
                     "qualityAuto": "Auto",
                     "hideRelatedVideosPlayer": "Hide Related Videos"
                 }
@@ -123,20 +102,6 @@
                                 "subtitle": "Nustatykite procentinę ribą, kurią pasiekus žiūrėti vaizdo įrašai bus paslėpti"
                             },
                             "setPagesToHideWatchedVideos": "Pasirinkti puslapius, kuriuose slėpti peržiūrėtus vaizdo įrašus"
-                        }
-                    },
-                    "screenDimming": {
-                        "title": "Ekrano pritemdymas",
-                        "options": {
-                            "enableScreenDimming": "Įgalinti Ekrano pritemdymą",
-                            "dimmingTimeout": {
-                                "title": "Pritemdymo delsa",
-                                "subtitle": "Nustatykite neveiklumo laiką (sekundėmis), po kurio ekranas pritems"
-                            },
-                            "dimmingOpacity": {
-                                "title": "Pritemdymo lygis",
-                                "subtitle": "Nustatykite ekrano pritemdymo lygį"
-                            }
                         }
                     },
                     "disableSidebarContents": {
@@ -251,10 +216,6 @@
                 "6": "- „GitHub Sponsors“: https://github.com/sponsors/reisxd"
             }
         }
-    },
-    "welcomeMsg": {
-        "title": "Sveiki! Čia – „OunceTube“",
-        "subtitle": "Eikite į nustatymus ir pasirinkite „„OunceTube“ nustatymai“, jei norite juos keisti."
     },
     "sponsorblock": {
         "segments": {

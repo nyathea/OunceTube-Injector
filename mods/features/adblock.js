@@ -21,7 +21,6 @@ JSON.parse = function () {
   const r = origParse.apply(this, arguments);
   try {
     const adBlockEnabled = configRead('enableAdBlock');
-    const signinReminderEnabled = configRead('enableSigninReminder');
 
     if (r?.playbackContext?.contentPlaybackContext) {
       // Handle inline playback without ads
@@ -46,28 +45,16 @@ JSON.parse = function () {
       r.paidContentOverlay = null;
     }
 
-    if (r?.streamingData?.adaptiveFormats && configRead('preferredVideoCodec') !== 'any') {
-      const preferredCodec = configRead('preferredVideoCodec');
-      const hasPreferredCodec = r.streamingData.adaptiveFormats.find(format => format.mimeType.includes(preferredCodec));
-      if (hasPreferredCodec) {
-        r.streamingData.adaptiveFormats = r.streamingData.adaptiveFormats.filter(format => {
-          if (format.mimeType.startsWith('audio/')) return true;
-          return format.mimeType.includes(preferredCodec);
-        });
-      }
-    }
-
     // Drop "masthead" ad from home screen
     if (
       r?.contents?.tvBrowseRenderer?.content?.tvSurfaceContentRenderer?.content
         ?.sectionListRenderer?.contents
     ) {
-      if (!signinReminderEnabled) {
-        r.contents.tvBrowseRenderer.content.tvSurfaceContentRenderer.content.sectionListRenderer.contents =
-          r.contents.tvBrowseRenderer.content.tvSurfaceContentRenderer.content.sectionListRenderer.contents.filter(
-            (elm) => !elm.feedNudgeRenderer
-          );
-      }
+      // The reminder for guests to sign in.
+      r.contents.tvBrowseRenderer.content.tvSurfaceContentRenderer.content.sectionListRenderer.contents =
+        r.contents.tvBrowseRenderer.content.tvSurfaceContentRenderer.content.sectionListRenderer.contents.filter(
+          (elm) => !elm.feedNudgeRenderer
+        );
 
       if (adBlockEnabled) {
         r.contents.tvBrowseRenderer.content.tvSurfaceContentRenderer.content.sectionListRenderer.contents =
@@ -173,12 +160,11 @@ JSON.parse = function () {
         r.contents.singleColumnWatchNextResults.pivot.sectionListRenderer.contents = [{}]
         r.contents.singleColumnWatchNextResults.pivot.sectionListRenderer.continuations = []
       }
-      if (!signinReminderEnabled) {
-        r.contents.singleColumnWatchNextResults.pivot.sectionListRenderer.contents =
-          r.contents.singleColumnWatchNextResults.pivot.sectionListRenderer.contents.filter(
-            (elm) => !elm.alertWithActionsRenderer
-          );
-      }
+      // The reminder for guests to sign in.
+      r.contents.singleColumnWatchNextResults.pivot.sectionListRenderer.contents =
+        r.contents.singleColumnWatchNextResults.pivot.sectionListRenderer.contents.filter(
+          (elm) => !elm.alertWithActionsRenderer
+        );
       processShelves(r.contents.singleColumnWatchNextResults.pivot.sectionListRenderer.contents, false);
       if (window.queuedVideos.videos.length > 0) {
         const queuedVideosClone = window.queuedVideos.videos.slice();

@@ -6,11 +6,7 @@
         "options": {
             "socialMedia": {
                 "title": "Sociālo mēdiju saites",
-                "qrCodeScanMessage": "Jūs varat apmeklēt {{name}} lapu, noskenējot zemāk redzamo QR kodu.",
-                "announcements": "Announcements",
-                "group": "Group",
-                "website": "Website",
-                "githubSponsors": "GitHub Sponsors"
+                "qrCodeScanMessage": "Jūs varat apmeklēt {{name}} lapu, noskenējot zemāk redzamo QR kodu."
             },
             "adBlock": "Reklāmu bloķētājs",
             "sponsorblock": {
@@ -46,21 +42,10 @@
                     "endScreenCards": "Slēpt beigu ekrāna kartītes",
                     "youThereRenderer": "Iespējot 'Vai jūs joprojām skatāties?' logu",
                     "paidPromoOverlay": "Iespējot 'Ietver apmaksātu reklāmu' pārklājumu",
-                    "whosWatching": {
-                        "title": "Izvēlne 'Kas skatās?'",
-                        "options": {
-                            "enableWW": "Iespējot 'Kas skatās?' izvēlni",
-                            "permaEnableWW": "Pastāvīgi iespējot 'Kas skatās?' izvēlni",
-                            "enableWWOnExit": "Rādīt 'Kas skatās?' izvēlni, aizverot lietotni"
-                        }
-                    },
-                    "fixUI": "Labot saskarni (UI)",
                     "hqThumbnails": "Iespējot augstas kvalitātes sīktēlus",
                     "longPress": "Iespējot garā nospiediena darbības",
                     "shorts": "Iespējot Shorts",
                     "videoPreviews": "Iespējot video priekšskatījumus",
-                    "ttWelcomeMsg": "Rādīt TT sveiciena ziņojumu",
-                    "guestSignInReminder": "Rādīt viesa pieteikšanās atgādinājumu",
                     "reloadHomeOnStartup": "Pārlādēt sākumlapu palaišanas brīdī"
                 }
             },
@@ -84,8 +69,7 @@
                             "showSuperThxBtn": "Rādīt 'Super Thanks' pogu",
                             "showSpeedCtrlBtn": "Rādīt ātruma kontroles pogu",
                             "showAIAskBtn": "Show Ask Button",
-                            "addMPBtn": "Show Mini Player Button",
-                            "swapMPWithPIP": "Swap Mini Player Button with PiP Button"
+                            "addMPBtn": "Show Mini Player Button"
                         }
                     },
                     "preferredVideoQuality": {
@@ -96,16 +80,11 @@
                         "title": "Ātruma iestatījumu soļi",
                         "subtitle": "Iestatiet ātruma pieauguma soļus video atskaņošanas pielāgošanai"
                     },
-                    "preferredVideoCodec": {
-                        "title": "Vēlamais video kodeks",
-                        "subtitle": "Izvēlieties vēlamo video kodeku atskaņošanai"
-                    },
                     "afr": "Automātisks kadru nomaiņas ātrums (AFR)",
                     "afrPauseDuration": {
                         "title": "AFR pauzes ilgums",
                         "subtitle": "Iestatiet ilgumu (sekundēs), uz kādu apturēt atskaņošanu, pielāgojot kadru nomaiņas ātrumu"
                     },
-                    "codecAny": "Any",
                     "qualityAuto": "Auto",
                     "hideRelatedVideosPlayer": "Hide Related Videos"
                 }
@@ -123,20 +102,6 @@
                                 "subtitle": "Iestatiet procentuālo slieksni noskatīto video slēpšanai"
                             },
                             "setPagesToHideWatchedVideos": "Izvēlēties lapas, kurās slēpt noskatītos video"
-                        }
-                    },
-                    "screenDimming": {
-                        "title": "Ekrāna aptumšošana",
-                        "options": {
-                            "enableScreenDimming": "Iespējot ekrāna aptumšošanu",
-                            "dimmingTimeout": {
-                                "title": "Aptumšošanas noildze",
-                                "subtitle": "Iestatiet bezdarbības laiku (sekundēs), pirms ekrāns aptumšojas"
-                            },
-                            "dimmingOpacity": {
-                                "title": "Aptumšošanas intensitāte",
-                                "subtitle": "Iestatiet ekrāna aptumšošanas caurspīdīguma līmeni"
-                            }
                         }
                     },
                     "disableSidebarContents": {
@@ -251,10 +216,6 @@
                 "6": "- GitHub Sponsors: https://github.com/sponsors/reisxd"
             }
         }
-    },
-    "welcomeMsg": {
-        "title": "Laipni lūdzam OunceTube",
-        "subtitle": "Dodieties uz iestatījumiem un noklikšķiniet uz 'OunceTube iestatījumi', lai veiktu izmaiņas."
     },
     "sponsorblock": {
         "segments": {

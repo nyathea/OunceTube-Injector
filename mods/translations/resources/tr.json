@@ -6,11 +6,7 @@
         "options": {
             "socialMedia": {
                 "title": "Sosyal Medya Bağlantıları",
-                "qrCodeScanMessage": "Aşağıdaki QR kodu tarayarak {{name}} sayfasını ziyaret edebilirsiniz.",
-                "announcements": "Duyurular",
-                "group": "Grup",
-                "website": "Web Sitesi",
-                "githubSponsors": "GitHub Sponsors"
+                "qrCodeScanMessage": "Aşağıdaki QR kodu tarayarak {{name}} sayfasını ziyaret edebilirsiniz."
             },
             "adBlock": "Reklam Engelleme",
             "sponsorblock": {
@@ -46,21 +42,10 @@
                     "endScreenCards": "Bitiş Ekranı Kartlarını Gizle",
                     "youThereRenderer": "'Hâlâ izliyor musunuz?' Öğesini Etkinleştir",
                     "paidPromoOverlay": "'Ücretli tanıtım içerir' Katmanını Etkinleştir",
-                    "whosWatching": {
-                        "title": "Kim İzliyor Menüsü",
-                        "options": {
-                            "enableWW": "Kim İzliyor Menüsünü Etkinleştir",
-                            "permaEnableWW": "Kim İzliyor Menüsünü Kalıcı Olarak Etkinleştir",
-                            "enableWWOnExit": "Uygulamadan Çıkışta Kim İzliyor Menüsünü Etkinleştir"
-                        }
-                    },
-                    "fixUI": "Arayüzü Düzelt",
                     "hqThumbnails": "Yüksek Kaliteli Küçük Resimleri Etkinleştir",
                     "longPress": "Uzun Basma Eylemlerini Etkinleştir",
                     "shorts": "Shorts'u Etkinleştir",
                     "videoPreviews": "Video Önizlemelerini Etkinleştir",
-                    "ttWelcomeMsg": "TT Karşılama Mesajını Göster",
-                    "guestSignInReminder": "Misafir Giriş Hatırlatmasını Göster",
                     "reloadHomeOnStartup": "Açılışta Ana Sayfayı Yeniden Yükle"
                 }
             },
@@ -84,8 +69,7 @@
                             "showSuperThxBtn": "Süper Teşekkür Düğmesini Göster",
                             "showAIAskBtn": "Soru Düğmesini Göster",
                             "showSpeedCtrlBtn": "Hız Kontrol Düğmesini Göster",
-                            "addMPBtn": "Mini Oynatıcı Düğmesini Göster",
-                            "swapMPWithPIP": "Mini Oynatıcı Düğmesini PiP Düğmesi ile Değiştir"
+                            "addMPBtn": "Mini Oynatıcı Düğmesini Göster"
                         }
                     },
                     "preferredVideoQuality": {
@@ -96,16 +80,11 @@
                         "title": "Hız Ayarı Artışları",
                         "subtitle": "Video oynatma hızı ayarlamaları için artış miktarını belirleyin"
                     },
-                    "preferredVideoCodec": {
-                        "title": "Tercih Edilen Video Kodlayıcı",
-                        "subtitle": "Oynatma için tercih edilen video kodlayıcıyı seçin"
-                    },
                     "afr": "Otomatik Kare Hızı",
                     "afrPauseDuration": {
                         "title": "Otomatik Kare Hızı Duraklatma Süresi",
                         "subtitle": "Kare hızı ayarlanırken video oynatmayı duraklatma süresini (saniye) ayarlayın"
                     },
-                    "codecAny": "Herhangi",
                     "qualityAuto": "Otomatik",
                     "hideRelatedVideosPlayer": "Benzer Videoları Gizle"
                 }
@@ -123,20 +102,6 @@
                                 "subtitle": "İzlenen videoları gizlemek için yüzde eşiğini ayarlayın"
                             },
                             "setPagesToHideWatchedVideos": "İzlenen Videoların Gizleneceği Sayfaları Belirle"
-                        }
-                    },
-                    "screenDimming": {
-                        "title": "Ekran Karartma",
-                        "options": {
-                            "enableScreenDimming": "Ekran Karartmayı Etkinleştir",
-                            "dimmingTimeout": {
-                                "title": "Karartma Zaman Aşımı",
-                                "subtitle": "Ekran kararmadan önceki hareketsizlik süresini (saniye) ayarlayın"
-                            },
-                            "dimmingOpacity": {
-                                "title": "Karartma Opaklığı",
-                                "subtitle": "Ekran karartma için opaklık seviyesini ayarlayın"
-                            }
                         }
                     },
                     "disableSidebarContents": {
@@ -251,10 +216,6 @@
                 "6": "- GitHub Sponsors: https://github.com/sponsors/reisxd"
             }
         }
-    },
-    "welcomeMsg": {
-        "title": "OunceTube'a Hoş Geldiniz",
-        "subtitle": "Ayarlar menüsüne gidip OunceTube Ayarları'na tıklayarak ayarları açabilirsiniz."
     },
     "sponsorblock": {
         "segments": {

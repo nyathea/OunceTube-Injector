@@ -6,11 +6,7 @@
         "options": {
             "socialMedia": {
                 "title": "Σύνδεσμοι για σόσιαλ μίντια",
-                "qrCodeScanMessage": "Μπορείτε να επισκευφθείτε την σελίδα {{name}} σαρώνοντας τον κωδικό QR παρακάτω.",
-                "announcements": "Announcements",
-                "group": "Group",
-                "website": "Website",
-                "githubSponsors": "GitHub Sponsors"
+                "qrCodeScanMessage": "Μπορείτε να επισκευφθείτε την σελίδα {{name}} σαρώνοντας τον κωδικό QR παρακάτω."
             },
             "adBlock": "Λειτουργία Ad Block",
             "sponsorblock": {
@@ -46,21 +42,10 @@
                     "endScreenCards": "Απόκρυψη καρτελών οθόνης τέλους",
                     "youThereRenderer": "Ενεργοποίηση μηνύματος 'Παρακολουθείτε ακόμα;'",
                     "paidPromoOverlay": "Ενεργοποίηση επικάλυψης 'Περιλαμβάνει προώθηση επί πληρωμή'",
-                    "whosWatching": {
-                        "title": "Μενού ποιος παρακολουθεί",
-                        "options": {
-                            "enableWW": "Ενεργοποίηση μενού ποιος παρακολουθεί",
-                            "permaEnableWW": "Μόνιμη ενεργοποίηση του μενού ποιος παρακολουθεί",
-                            "enableWWOnExit": "Ενεργοποιήση μενού ποιος παρακολουθεί κατά την έξοδο από την εφαρμογή"
-                        }
-                    },
-                    "fixUI": "Διόρθωση διεπαφής",
                     "hqThumbnails": "Ενεργοποίηση μικρογραφιών υψηλής ποιότητας",
                     "longPress": "Ενεργοποίηση ενεργειών με παρατεταμένο πάτημα",
                     "shorts": "Ενεργοποίηση Shorts",
                     "videoPreviews": "Ενεργοποιήστε τις προεπισκοπήσεις βίντεο",
-                    "ttWelcomeMsg": "Εμφάνιση μηνύματος καλωσορίσματος TizenTube",
-                    "guestSignInReminder": "Εμφάνιση υπενθύμισης σύνδεσης επισκέπτη",
                     "reloadHomeOnStartup": "Επαναφόρτωση αρχικής σελίδας κατά την εκκίνηση"
                 }
             },
@@ -84,8 +69,7 @@
                             "showSuperThxBtn": "Εμφάνιση κουμπιού σούπερ ευχαριστιών",
                             "showSpeedCtrlBtn": "Εμφάνιση κουμπιού ελέγχου ταχύτητας",
                             "showAIAskBtn": "Show Ask Button",
-                            "addMPBtn": "Show Mini Player Button",
-                            "swapMPWithPIP": "Swap Mini Player Button with PiP Button"
+                            "addMPBtn": "Show Mini Player Button"
                         }
                     },
                     "preferredVideoQuality": {
@@ -96,16 +80,11 @@
                         "title": "Ρυθμίσεις ποσοτικών αυξήσεων στην ταχύτητα βίντεο",
                         "subtitle": "Ρύθμιστε τις ποσοτικές αυξήσεις στην ταχύτητα αναπαραγωγής βίντεο"
                     },
-                    "preferredVideoCodec": {
-                        "title": "Προτιμώμενος αποκωδικοποιητής βίντεο",
-                        "subtitle": "Επιλογή προτιμώμενου αποκωδικοποιητή βίντεο για αναπαραγωγή"
-                    },
                     "afr": "Αυτόματος ρυθμός καρέ",
                     "afrPauseDuration": {
                         "title": "Αυτόματη διάρκεια παύσης κατά τον ρυθμό καρέ",
                         "subtitle": "Ρυθμίστε τη διάρκεια παύσης του βίντεο (σε δευτερόλεπτα) κατά την προσαρμογή του ρυθμού καρέ"
                     },
-                    "codecAny": "Any",
                     "qualityAuto": "Auto",
                     "hideRelatedVideosPlayer": "Hide Related Videos"
                 }
@@ -123,20 +102,6 @@
                                 "subtitle": "Ορίστε το όριο ποσοστού για την απόκρυψη των βίντεο που παρακολουθήσατε"
                             },
                             "setPagesToHideWatchedVideos": "Ρυθμίστε τις σελίδες για απόκρυψη βίντεο που παρακολουθήσατε"
-                        }
-                    },
-                    "screenDimming": {
-                        "title": "Συσκότιση οθόνης",
-                        "options": {
-                            "enableScreenDimming": "Ενεργοποίηση συσκότισης οθόνης",
-                            "dimmingTimeout": {
-                                "title": "Χρονικό όριο συσκότισης",
-                                "subtitle": "Ρυθμίστε το χρονικό όριο αδράνειας (σε δευτερόλεπτα) πριν συσκοτιθεί η οθόνη"
-                            },
-                            "dimmingOpacity": {
-                                "title": "Αδιαφάνεια συσκότισης",
-                                "subtitle": "Ρυθμίστε το επίπεδο αδιαφάνειας για τη μείωση της φωτεινότητας της οθόνης"
-                            }
                         }
                     },
                     "disableSidebarContents": {
@@ -251,10 +216,6 @@
                 "6": "- Χορηγοί GitHub: https://github.com/sponsors/reisxd"
             }
         }
-    },
-    "welcomeMsg": {
-        "title": "Καλώς ήρθατε στο OunceTube",
-        "subtitle": "Μεταβείτε στις ρυθμίσεις και κάντε κλικ στις ρυθμίσεις OunceTube για επιλογές."
     },
     "sponsorblock": {
         "segments": {

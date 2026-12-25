@@ -9,11 +9,7 @@
         "options": {
             "socialMedia": {
                 "title": "Social Media Links",
-                "qrCodeScanMessage": "You can visit the {{name}} page by scanning the QR code below.",
-                "announcements": "Announcements",
-                "group": "Group",
-                "website": "Website",
-                "githubSponsors": "GitHub Sponsors"
+                "qrCodeScanMessage": "You can visit the {{name}} page by scanning the QR code below."
             },
             "adBlock": "Ad Block",
             "sponsorblock": {
@@ -49,21 +45,10 @@
                     "endScreenCards": "Hide End Screen Cards",
                     "youThereRenderer": "Enable 'Are you still watching?' Renderer",
                     "paidPromoOverlay": "Enable 'Includes paid promotion' Overlay",
-                    "whosWatching": {
-                        "title": "Who's Watching Menu",
-                        "options": {
-                            "enableWW": "Enable Who's Watching Menu",
-                            "permaEnableWW": "Permanently Enable Who's Watching Menu",
-                            "enableWWOnExit": "Enable Who's Watching Menu on App Exit"
-                        }
-                    },
-                    "fixUI": "Fix UI",
                     "hqThumbnails": "Enable High Quality Thumbnails",
                     "longPress": "Enable Long Press Actions",
                     "shorts": "Enable Shorts",
                     "videoPreviews": "Enable Video Previews",
-                    "ttWelcomeMsg": "Show TT Welcome Message",
-                    "guestSignInReminder": "Show Guest Sign In Reminder",
                     "reloadHomeOnStartup": "Reload Home on Startup"
                 }
             },
@@ -87,8 +72,7 @@
                             "showSuperThxBtn": "Show Super Thanks Button",
                             "showAIAskBtn": "Show Ask Button",
                             "showSpeedCtrlBtn": "Show Speed Controls Button",
-                            "addMPBtn": "Show Mini Player Button",
-                            "swapMPWithPIP": "Swap Mini Player Button with PiP Button"
+                            "addMPBtn": "Show Mini Player Button"
                         }
                     },
                     "preferredVideoQuality": {
@@ -99,16 +83,11 @@
                         "title": "Speed Settings Increments",
                         "subtitle": "Set the speed increments for video playback speed adjustments"
                     },
-                    "preferredVideoCodec": {
-                        "title": "Preferred Video Codec",
-                        "subtitle": "Choose the preferred video codec for playback"
-                    },
                     "afr": "Auto Frame Rate",
                     "afrPauseDuration": {
                         "title": "Auto Frame Rate Pause Duration",
                         "subtitle": "Set the duration (in seconds) to pause video playback when adjusting frame rate"
                     },
-                    "codecAny": "Any",
                     "qualityAuto": "Auto",
                     "hideRelatedVideosPlayer": "Hide Related Videos"
                 }
@@ -132,20 +111,6 @@
                                 "subtitle": "Set the percentage threshold for hiding watched videos"
                             },
                             "setPagesToHideWatchedVideos": "Set Pages to Hide Watched Videos"
-                        }
-                    },
-                    "screenDimming": {
-                        "title": "Screen Dimming",
-                        "options": {
-                            "enableScreenDimming": "Enable Screen Dimming",
-                            "dimmingTimeout": {
-                                "title": "Dimming Timeout",
-                                "subtitle": "Set the inactivity timeout (in seconds) before the screen dims"
-                            },
-                            "dimmingOpacity": {
-                                "title": "Dimming Opacity",
-                                "subtitle": "Set the opacity level for screen dimming"
-                            }
                         }
                     },
                     "disableSidebarContents": {
@@ -254,10 +219,6 @@
                 "6": "- GitHub Sponsors: https://github.com/sponsors/reisxd"
             }
         }
-    },
-    "welcomeMsg": {
-        "title": "Welcome to OunceTube",
-        "subtitle": "Go to settings and click on OunceTube Settings for settings."
     },
     "sponsorblock": {
         "segments": {

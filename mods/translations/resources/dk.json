@@ -6,11 +6,7 @@
         "options": {
             "socialMedia": {
                 "title": "Links til Sociale Medier",
-                "qrCodeScanMessage": "Du kan besøge {{name}} siden ved at scanne QR-koden nedenfor.",
-                "announcements": "Announcements",
-                "group": "Group",
-                "website": "Website",
-                "githubSponsors": "GitHub Sponsors"
+                "qrCodeScanMessage": "Du kan besøge {{name}} siden ved at scanne QR-koden nedenfor."
             },
             "adBlock": "Reklameblokering",
             "sponsorblock": {
@@ -46,21 +42,10 @@
                     "endScreenCards": "Skjul Slutskærmskort",
                     "youThereRenderer": "Aktivér 'Ser du stadig med?'-renderer",
                     "paidPromoOverlay": "Aktivér 'Indeholder betalt promovering'-overlay",
-                    "whosWatching": {
-                        "title": "Hvem Ser Med-menu",
-                        "options": {
-                            "enableWW": "Aktivér Hvem Ser Med-menu",
-                            "permaEnableWW": "Aktivér Hvem Ser Med-menu Permanent",
-                            "enableWWOnExit": "Aktivér Hvem Ser Med-menu ved Afslutning af App"
-                        }
-                    },
-                    "fixUI": "Reparér UI",
                     "hqThumbnails": "Aktivér Højkvalitets-thumbnails",
                     "longPress": "Aktivér handlinger ved langt tryk",
                     "shorts": "Aktivér Shorts",
                     "videoPreviews": "Aktivér Videoforhåndsvisninger",
-                    "ttWelcomeMsg": "Vis TT-velkomstbesked",
-                    "guestSignInReminder": "Vis Gæstelogin-påmindelse",
                     "reloadHomeOnStartup": "Genindlæs Hjem ved Opstart"
                 }
             },
@@ -84,8 +69,7 @@
                             "showSuperThxBtn": "Vis Super Tak-knap",
                             "showSpeedCtrlBtn": "Vis Knap til Hastighedskontrol",
                             "showAIAskBtn": "Show Ask Button",
-                            "addMPBtn": "Show Mini Player Button",
-                            "swapMPWithPIP": "Swap Mini Player Button with PiP Button"
+                            "addMPBtn": "Show Mini Player Button"
                         }
                     },
                     "preferredVideoQuality": {
@@ -96,16 +80,11 @@
                         "title": "Intervaller for Hastighedsindstillinger",
                         "subtitle": "Angiv intervallerne for justering af videoafspilningshastighed"
                     },
-                    "preferredVideoCodec": {
-                        "title": "Foretrukken Videocodec",
-                        "subtitle": "Vælg den foretrukne videocodec til afspilning"
-                    },
                     "afr": "Automatisk Billedfrekvens",
                     "afrPauseDuration": {
                         "title": "Pausevarighed for Automatisk Billedfrekvens",
                         "subtitle": "Angiv varigheden (i sekunder) for at sætte videoafspilning på pause ved justering af billedfrekvens"
                     },
-                    "codecAny": "Any",
                     "qualityAuto": "Auto",
                     "hideRelatedVideosPlayer": "Hide Related Videos"
                 }
@@ -123,20 +102,6 @@
                                 "subtitle": "Angiv procentgrænsen, hvor sete videoer skjules"
                             },
                             "setPagesToHideWatchedVideos": "Vælg Sider, Hvor Sete Videoer Skal Skjules"
-                        }
-                    },
-                    "screenDimming": {
-                        "title": "Skærmdæmpning",
-                        "options": {
-                            "enableScreenDimming": "Aktivér Skærmdæmpning",
-                            "dimmingTimeout": {
-                                "title": "Timeout for Skærmdæmpning",
-                                "subtitle": "Angiv inaktivitetstimeout (i sekunder), før skærmen dæmpes"
-                            },
-                            "dimmingOpacity": {
-                                "title": "Opacitet for Skærmdæmpning",
-                                "subtitle": "Angiv opacitetsniveauet for skærmdæmpning"
-                            }
                         }
                     },
                     "disableSidebarContents": {
@@ -251,10 +216,6 @@
                 "6": "- GitHub Sponsors: https://github.com/sponsors/reisxd"
             }
         }
-    },
-    "welcomeMsg": {
-        "title": "Velkommen til OunceTube",
-        "subtitle": "Gå til indstillinger, og klik på OunceTube-indstillinger for at åbne indstillingerne."
     },
     "sponsorblock": {
         "segments": {

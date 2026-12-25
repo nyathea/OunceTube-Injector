@@ -6,11 +6,7 @@
         "options": {
             "socialMedia": {
                 "title": "Linki do mediów społecznościowych",
-                "qrCodeScanMessage": "Możesz odwiedzić stronę {{name}}, skanując poniższy kod QR.",
-                "announcements": "Ogłoszenia",
-                "group": "Grupa",
-                "website": "Strona internetowa",
-                "githubSponsors": "GitHub Sponsors"
+                "qrCodeScanMessage": "Możesz odwiedzić stronę {{name}}, skanując poniższy kod QR."
             },
             "adBlock": "Blokada reklam",
             "sponsorblock": {
@@ -46,21 +42,10 @@
                     "endScreenCards": "Ukryj karty końcowe",
                     "youThereRenderer": "Powiadomienie o bezczynności",
                     "paidPromoOverlay": "Włącz informację o płatnej promocji",
-                    "whosWatching": {
-                        "title": "Ekran „Kto ogląda”",
-                        "options": {
-                            "enableWW": "Włącz ekran wyboru profilu",
-                            "permaEnableWW": "Zawsze pokazuj wybór profilu",
-                            "enableWWOnExit": "Pytaj o profil przy wyjściu z aplikacji"
-                        }
-                    },
-                    "fixUI": "Napraw interfejs",
                     "hqThumbnails": "Wysoka jakość miniaturek",
                     "longPress": "Włącz funkcje przytrzymania",
                     "shorts": "Włącz Shorts",
                     "videoPreviews": "Włącz podgląd filmu",
-                    "ttWelcomeMsg": "Pokaż powitanie TT",
-                    "guestSignInReminder": "Przypomnienie o zalogowaniu się dla gości",
                     "reloadHomeOnStartup": "Odśwież stronę główną przy starcie"
                 }
             },
@@ -84,8 +69,7 @@
                             "showSuperThxBtn": "Pokaż przycisk Super Podziękowania",
                             "showAIAskBtn": "Pokaż przycisk Zapytaj",
                             "showSpeedCtrlBtn": "Pokaż przycisk kontroli prędkości",
-                            "addMPBtn": "Pokaż przycisk miniodtwarzacza",
-                            "swapMPWithPIP": "Zamień miniodtwarzacz na PiP"
+                            "addMPBtn": "Pokaż przycisk miniodtwarzacza"
                         }
                     },
                     "preferredVideoQuality": {
@@ -96,16 +80,11 @@
                         "title": "Krok zmiany prędkości",
                         "subtitle": "Ustaw krok zmiany prędkości odtwarzania"
                     },
-                    "preferredVideoCodec": {
-                        "title": "Preferowany kodek wideo",
-                        "subtitle": "Wybierz preferowany kodek wideo do odtwarzania"
-                    },
                     "afr": "Automatyczna liczba klatek na sekundę (AFR)",
                     "afrPauseDuration": {
                         "title": "Czas pauzy przy automatycznej zmianie klatek",
                         "subtitle": "Ustaw czas trwania (w sekundach) pauzy odtwarzania wideo podczas dostosowywania liczby klatek na sekundę"
                     },
-                    "codecAny": "Dowolny",
                     "qualityAuto": "Automatyczna",
                     "hideRelatedVideosPlayer": "Hide Related Videos"
                 }
@@ -129,20 +108,6 @@
                                 "subtitle": "Ustaw próg procentowy dla ukrywania obejrzanych filmów"
                             },
                             "setPagesToHideWatchedVideos": "Ukrywaj obejrzane na stronach"
-                        }
-                    },
-                    "screenDimming": {
-                        "title": "Przyciemnianie ekranu",
-                        "options": {
-                            "enableScreenDimming": "Włącz przyciemnianie ekranu",
-                            "dimmingTimeout": {
-                                "title": "Czas do przyciemnienia",
-                                "subtitle": "Ustaw czas bezczynności przed przyciemnieniem ekranu"
-                            },
-                            "dimmingOpacity": {
-                                "title": "Krycie przyciemnienia",
-                                "subtitle": "Ustaw poziom krycia (nieprzezroczystości) przyciemnienia ekranu"
-                            }
                         }
                     },
                     "disableSidebarContents": {
@@ -251,10 +216,6 @@
                 "6": "- GitHub Sponsors: https://github.com/sponsors/reisxd"
             }
         }
-    },
-    "welcomeMsg": {
-        "title": "Witaj w OunceTube",
-        "subtitle": "Aby przejść do ustawień, wejdź w ustawienia i wybierz Ustawienia OunceTube."
     },
     "sponsorblock": {
         "segments": {

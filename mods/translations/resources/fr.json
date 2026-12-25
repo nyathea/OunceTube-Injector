@@ -9,11 +9,7 @@
         "options": {
             "socialMedia": {
                 "title": "Liens des réseaux sociaux",
-                "qrCodeScanMessage": "Vous pouvez visiter la page {{name}} en scannant le code QR ci-dessous.",
-                "announcements": "Annonces",
-                "group": "Groupe",
-                "website": "Site web",
-                "githubSponsors": "GitHub Sponsors"
+                "qrCodeScanMessage": "Vous pouvez visiter la page {{name}} en scannant le code QR ci-dessous."
             },
             "adBlock": "Bloqueur de publicités",
             "sponsorblock": {
@@ -49,21 +45,10 @@
                     "endScreenCards": "Masquer les cartes d'écran de fin",
                     "youThereRenderer": "Activer la fenêtre « Êtes-vous toujours là ? »",
                     "paidPromoOverlay": "Activer l'overlay « Contient une promotion payante »",
-                    "whosWatching": {
-                        "title": "Menu Qui regarde",
-                        "options": {
-                            "enableWW": "Activer le menu Qui regarde",
-                            "permaEnableWW": "Activer le menu Qui regarde en permanence",
-                            "enableWWOnExit": "Activer le menu Qui regarde à la fermeture de l'application"
-                        }
-                    },
-                    "fixUI": "Corriger l'interface utilisateur",
                     "hqThumbnails": "Activer les miniatures haute qualité",
                     "longPress": "Activer les actions par appui long",
                     "shorts": "Activer les Shorts",
                     "videoPreviews": "Activer les aperçus vidéo",
-                    "ttWelcomeMsg": "Afficher le message de bienvenue TT",
-                    "guestSignInReminder": "Afficher le rappel de connexion invité",
                     "reloadHomeOnStartup": "Recharger l'accueil au démarrage"
                 }
             },
@@ -87,8 +72,7 @@
                             "showSuperThxBtn": "Afficher le bouton Super Merci",
                             "showAIAskBtn": "Afficher le bouton Demander",
                             "showSpeedCtrlBtn": "Afficher le bouton des contrôles de vitesse",
-                            "addMPBtn": "Afficher le bouton du mini lecteur",
-                            "swapMPWithPIP": "Remplacer le bouton du mini lecteur par celui de l'incrustation d'image"
+                            "addMPBtn": "Afficher le bouton du mini lecteur"
                         }
                     },
                     "preferredVideoQuality": {
@@ -99,16 +83,11 @@
                         "title": "Incréments des paramètres de vitesse",
                         "subtitle": "Définissez les incréments de vitesse pour les ajustements de vitesse de lecture vidéo"
                     },
-                    "preferredVideoCodec": {
-                        "title": "Paramètres Codec",
-                        "subtitle": "Choisissez le codec vidéo préféré pour la lecture"
-                    },
                     "afr": "Fréquence d'images automatique",
                     "afrPauseDuration": {
                         "title": "Durée de pause pour la fréquence d'images automatique",
                         "subtitle": "Définissez la durée (en secondes) de la pause de lecture vidéo lors de l'ajustement de la fréquence d'images"
                     },
-                    "codecAny": "Tous",
                     "qualityAuto": "Auto",
                     "hideRelatedVideosPlayer": "Masquer les vidéos associées"
                 }
@@ -132,20 +111,6 @@
                                 "subtitle": "Définissez le pourcentage seuil pour masquer les vidéos regardées"
                             },
                             "setPagesToHideWatchedVideos": "Définir les pages où masquer les vidéos regardées"
-                        }
-                    },
-                    "screenDimming": {
-                        "title": "Assombrissement de l'écran",
-                        "options": {
-                            "enableScreenDimming": "Activer l'assombrissement de l'écran",
-                            "dimmingTimeout": {
-                                "title": "Délai d'assombrissement",
-                                "subtitle": "Définissez le délai d'inactivité (en secondes) avant l'assombrissement de l'écran"
-                            },
-                            "dimmingOpacity": {
-                                "title": "Opacité de l'assombrissement",
-                                "subtitle": "Définissez le niveau d'opacité pour l'assombrissement de l'écran"
-                            }
                         }
                     },
                     "disableSidebarContents": {
@@ -254,10 +219,6 @@
                 "6": "- GitHub Sponsors : https://github.com/sponsors/reisxd"
             }
         }
-    },
-    "welcomeMsg": {
-        "title": "Bienvenue dans OunceTube",
-        "subtitle": "Rendez-vous dans les paramètres et cliquez sur « Paramètres de OunceTube »."
     },
     "sponsorblock": {
         "segments": {

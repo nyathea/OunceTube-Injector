@@ -6,11 +6,7 @@
         "options": {
             "socialMedia": {
                 "title": "روابط وسائل التواصل الاجتماعي",
-                "qrCodeScanMessage": "يمكنك زيارة صفحة {{name}} عبر مسح رمز QR أدناه.",
-                "announcements": "Announcements",
-                "group": "Group",
-                "website": "Website",
-                "githubSponsors": "GitHub Sponsors"
+                "qrCodeScanMessage": "يمكنك زيارة صفحة {{name}} عبر مسح رمز QR أدناه."
             },
             "adBlock": "حجب الإعلانات",
             "sponsorblock": {
@@ -46,21 +42,10 @@
                     "endScreenCards": "إخفاء بطاقات شاشة نهاية الفيديو",
                     "youThereRenderer": "تمكين خاصية 'هل مازلت تشاهد؟'",
                     "paidPromoOverlay": "تمكين إشعار 'يتضمن إعلانًا ترويجيًا مدفوعًا'",
-                    "whosWatching": {
-                        "title": "قائمة من يشاهد المحتوى؟",
-                        "options": {
-                            "enableWW": "تمكين قائمة من يشاهد المحتوى",
-                            "permaEnableWW": "تمكين قائمة من يشاهد المحتوى بشكل دائم",
-                            "enableWWOnExit": "تمكين قائمة من يشاهد المحتوى عند الخروج من التطبيق"
-                        }
-                    },
-                    "fixUI": "إصلاح الواجهة",
                     "hqThumbnails": "تمكين الصور المصغّرة عالية الجودة",
                     "longPress": "تمكين إجراءات الضغط المطوّل",
                     "shorts": "تمكين Shorts",
                     "videoPreviews": "تمكين معاينات الفيديو",
-                    "ttWelcomeMsg": "عرض رسالة الترحيب",
-                    "guestSignInReminder": "عرض تذكير تسجيل الدخول للضيف",
                     "reloadHomeOnStartup": "إعادة تحميل الصفحة الرئيسية عند بدء التشغيل"
                 }
             },
@@ -84,7 +69,6 @@
                             "showSuperThxBtn": "عرض زر SuperThanks",
                             "showSpeedCtrlBtn": "عرض زر التحكم بالسرعة",
                             "addMPBtn": "عرض زر مشغل الفيديو المصغر",
-                            "swapMPWithPIP": "استبدال زر المشغل المصغر بزر صورة داخل صورة",
                             "showAIAskBtn": "Show Ask Button"
                         }
                     },
@@ -96,16 +80,11 @@
                         "title": "إعدادات سرعة التشغيل",
                         "subtitle": "تحديد درجات تغيير سرعة تشغيل الفيديو"
                     },
-                    "preferredVideoCodec": {
-                        "title": "ترميز الفيديو المفضل",
-                        "subtitle": "اختر ترميز الفيديو المفضل للتشغيل"
-                    },
                     "afr": "معدل الإطارات التلقائي",
                     "afrPauseDuration": {
                         "title": "مدة الإيقاف لمعدل الإطارات التلقائي",
                         "subtitle": "تحديد مدة التوقف (بالثواني) عند ضبط معدل الإطارات"
                     },
-                    "codecAny": "Any",
                     "qualityAuto": "Auto",
                     "hideRelatedVideosPlayer": "Hide Related Videos"
                 }
@@ -123,20 +102,6 @@
                                 "subtitle": "تحديد الصفحات لإخفاء الفيديوهات المُشاهدة"
                             },
                             "setPagesToHideWatchedVideos": "تحديد الصفحات لإخفاء الفيديوهات المُشاهدة"
-                        }
-                    },
-                    "screenDimming": {
-                        "title": "تعتيم الشاشة",
-                        "options": {
-                            "enableScreenDimming": "تمكين تعتيم الشاشة",
-                            "dimmingTimeout": {
-                                "title": "وقت التعتيم",
-                                "subtitle": "تحديد وقت عدم النشاط (بالثواني) قبل التعتيم"
-                            },
-                            "dimmingOpacity": {
-                                "title": "شفافية التعتيم",
-                                "subtitle": "تحديد مستوى شفافية التعتيم"
-                            }
                         }
                     },
                     "disableSidebarContents": {
@@ -251,10 +216,6 @@
                 "6": "- GitHub Sponsors: https://github.com/sponsors/reisxd"
             }
         }
-    },
-    "welcomeMsg": {
-        "title": "مرحبًا بك في OunceTube",
-        "subtitle": "انتقل إلى الإعدادات واضغط على إعدادات OunceTube."
     },
     "sponsorblock": {
         "segments": {
