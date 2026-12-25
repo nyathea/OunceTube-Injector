@@ -6,11 +6,7 @@
         "options": {
             "socialMedia": {
                 "title": "tayqeq ghom",
-                "qrCodeScanMessage": "{{name}} mI' yIbej QR meryaq yImej.",
-                "announcements": "Announcements",
-                "group": "Group",
-                "website": "Website",
-                "githubSponsors": "GitHub Sponsors"
+                "qrCodeScanMessage": "{{name}} mI' yIbej QR meryaq yImej."
             },
             "adBlock": "reH lI' vI'ogh",
             "sponsorblock": {
@@ -46,21 +42,10 @@
                     "endScreenCards": "mej meryaq yISo'",
                     "youThereRenderer": "'DaHjaj bIbejtaH?' yIchu'",
                     "paidPromoOverlay": "Hvep De' yIcha'",
-                    "whosWatching": {
-                        "title": "'Iv bejtaH?'",
-                        "options": {
-                            "enableWW": "'Iv bejtaH?' yIchu'",
-                            "permaEnableWW": "reH 'Iv bejtaH?' yIchu'",
-                            "enableWWOnExit": "mej 'Iv bejtaH?' yIchu'"
-                        }
-                    },
-                    "fixUI": "UI yIchoH",
                     "hqThumbnails": "HQ mI' yIchu'",
                     "longPress": "nI' meryaq yIchu'",
                     "shorts": "Shorts video yIchu'",
                     "videoPreviews": "Video Previews yIchu'",
-                    "ttWelcomeMsg": "TT yI'el De' yIcha'",
-                    "guestSignInReminder": "guest Sign In yImej",
                     "reloadHomeOnStartup": "Home yIchoH"
                 }
             },
@@ -84,7 +69,6 @@
                             "showSuperThxBtn": "Super Thanks meryaq yIcha'",
                             "showSpeedCtrlBtn": "Do' choHmeH meryaq yIcha'",
                             "addMPBtn": "Mini Player meryaq yIcha'",
-                            "swapMPWithPIP": "Mini Player meryaq choH PiP meryaq",
                             "showAIAskBtn": "Show Ask Button"
                         }
                     },
@@ -96,16 +80,11 @@
                         "title": "Do' choHtaHghach",
                         "subtitle": "Do' yInuqlI'"
                     },
-                    "preferredVideoCodec": {
-                        "title": "video Codec",
-                        "subtitle": "video Codec yInuqlI'"
-                    },
                     "afr": "Auto Frame Rate",
                     "afrPauseDuration": {
                         "title": "AFR mev Duration",
                         "subtitle": "mev (seconds) yInuqlI'"
                     },
-                    "codecAny": "Any",
                     "qualityAuto": "Auto",
                     "hideRelatedVideosPlayer": "Hide Related Videos"
                 }
@@ -123,20 +102,6 @@
                                 "subtitle": "% yInuqlI'"
                             },
                             "setPagesToHideWatchedVideos": "Pages yInuqlI'"
-                        }
-                    },
-                    "screenDimming": {
-                        "title": "Screen Dimming",
-                        "options": {
-                            "enableScreenDimming": "Screen Dimming yIchu'",
-                            "dimmingTimeout": {
-                                "title": "Timeout",
-                                "subtitle": "Timeout (seconds) yInuqlI'"
-                            },
-                            "dimmingOpacity": {
-                                "title": "Opacity",
-                                "subtitle": "Opacity yInuqlI'"
-                            }
                         }
                     },
                     "disableSidebarContents": {
@@ -251,10 +216,6 @@
                 "6": "- GitHub Sponsors: https://github.com/sponsors/reisxd"
             }
         }
-    },
-    "welcomeMsg": {
-        "title": "OunceTube-Daq yI'el!",
-        "subtitle": "choHtaHghach yInuqlI'!"
     },
     "sponsorblock": {
         "segments": {

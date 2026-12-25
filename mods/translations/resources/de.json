@@ -6,11 +6,7 @@
         "options": {
             "socialMedia": {
                 "title": "Social-Media-Links",
-                "qrCodeScanMessage": "Du kannst die {{name}}-Seite besuchen, indem du den untenstehenden QR-Code scannst.",
-                "announcements": "Anzeigen",
-                "group": "Gruppe",
-                "website": "Website",
-                "githubSponsors": "GitHub Sponsoren"
+                "qrCodeScanMessage": "Du kannst die {{name}}-Seite besuchen, indem du den untenstehenden QR-Code scannst."
             },
             "adBlock": "Werbeblocker",
             "sponsorblock": {
@@ -46,21 +42,10 @@
                     "endScreenCards": "Endbildschirm-Karten ausblenden",
                     "youThereRenderer": "'Schaust du noch?' anzeigen",
                     "paidPromoOverlay": "'Enthält bezahlte Werbung'-Overlay anzeigen",
-                    "whosWatching": {
-                        "title": "„Wer schaut?“ Menü",
-                        "options": {
-                            "enableWW": "„Wer schaut?“ Menü aktivieren",
-                            "permaEnableWW": "„Wer schaut?“ Menü dauerhaft aktivieren",
-                            "enableWWOnExit": "„Wer schaut?“ Menü beim Beenden der App anzeigen"
-                        }
-                    },
-                    "fixUI": "UI korrigieren",
                     "hqThumbnails": "Hochqualitative Thumbnails aktivieren",
                     "longPress": "Aktionen bei langem Drücken aktivieren",
                     "shorts": "Shorts aktivieren",
                     "videoPreviews": "Videovorschauen aktivieren",
-                    "ttWelcomeMsg": "TT-Begrüßungsnachricht anzeigen",
-                    "guestSignInReminder": "Gast-Anmeldeerinnerung anzeigen",
                     "reloadHomeOnStartup": "Startseite beim Start neu laden"
                 }
             },
@@ -84,8 +69,7 @@
                             "showSuperThxBtn": "Super-Thanks-Button anzeigen",
                             "showAIAskBtn": "KI-Frage-Button anzeigen",
                             "showSpeedCtrlBtn": "Geschwindigkeitssteuerungs-Button anzeigen",
-                            "addMPBtn": "Miniplayer-Schaltfläche anzeigen",
-                            "swapMPWithPIP": "Miniplayer-Schaltfläche durch PiP ersetzen"
+                            "addMPBtn": "Miniplayer-Schaltfläche anzeigen"
                         }
                     },
                     "preferredVideoQuality": {
@@ -96,16 +80,11 @@
                         "title": "Geschwindigkeitsstufen",
                         "subtitle": "Lege die Schritte für Anpassungen der Wiedergabegeschwindigkeit fest"
                     },
-                    "preferredVideoCodec": {
-                        "title": "Bevorzugter Videocodec",
-                        "subtitle": "Wähle den bevorzugten Videocodec für die Wiedergabe"
-                    },
                     "afr": "Automatische Bildrate",
                     "afrPauseDuration": {
                         "title": "Pause bei automatischer Bildrate",
                         "subtitle": "Lege fest, wie lange (in Sekunden) das Video pausiert wird, wenn die Bildrate angepasst wird"
                     },
-                    "codecAny": "Beliebig",
                     "qualityAuto": "Automatisch",
                     "hideRelatedVideosPlayer": "Hide Related Videos"
                 }
@@ -129,20 +108,6 @@
                                 "subtitle": "Lege den Prozentsatz fest, ab dem Videos als angesehen gelten und ausgeblendet werden"
                             },
                             "setPagesToHideWatchedVideos": "Seiten festlegen, auf denen angesehene Videos ausgeblendet werden"
-                        }
-                    },
-                    "screenDimming": {
-                        "title": "Bildschirmabdunklung",
-                        "options": {
-                            "enableScreenDimming": "Bildschirmabdunklung aktivieren",
-                            "dimmingTimeout": {
-                                "title": "Timeout für Abdunklung",
-                                "subtitle": "Lege die Inaktivitätszeit (in Sekunden) fest, bevor der Bildschirm abgedunkelt wird"
-                            },
-                            "dimmingOpacity": {
-                                "title": "Abdunklungs-Deckkraft",
-                                "subtitle": "Lege die Deckkraft der Bildschirmabdunklung fest"
-                            }
                         }
                     },
                     "disableSidebarContents": {
@@ -251,10 +216,6 @@
                 "6": "- GitHub Sponsoren: https://github.com/sponsors/reisxd"
             }
         }
-    },
-    "welcomeMsg": {
-        "title": "Willkommen bei OunceTube",
-        "subtitle": "Gehe zu den Einstellungen und klicke auf OunceTube-Einstellungen."
     },
     "sponsorblock": {
         "segments": {

@@ -6,11 +6,7 @@
         "options": {
             "socialMedia": {
                 "title": "Sosial media keçidləri",
-                "qrCodeScanMessage": "Aşağıdakı QR kodunu oxudaraq {{name}} səhifəsinə keçə bilərsən.",
-                "announcements": "Elanlar",
-                "group": "Qrup",
-                "website": "Veb sayt",
-                "githubSponsors": "GitHub Sponsors"
+                "qrCodeScanMessage": "Aşağıdakı QR kodunu oxudaraq {{name}} səhifəsinə keçə bilərsən."
             },
             "adBlock": "Reklamların bloklanması",
             "sponsorblock": {
@@ -46,21 +42,10 @@
                     "endScreenCards": "Son ekran kartlarını gizlət",
                     "youThereRenderer": "“Hələ baxırsan?” bildirişini aktivləşdir",
                     "paidPromoOverlay": "“Ödənişli reklam var” yazısını aktivləşdir",
-                    "whosWatching": {
-                        "title": "“Kim baxır?” menyusu",
-                        "options": {
-                            "enableWW": "“Kim baxır?” menyusunu aktivləşdir",
-                            "permaEnableWW": "“Kim baxır?” menyusunu daimi aktivləşdir",
-                            "enableWWOnExit": "Çıxışda “Kim baxır?” menyusunu aktivləşdir"
-                        }
-                    },
-                    "fixUI": "İnterfeysi düzəlt",
                     "hqThumbnails": "Yüksək keyfiyyətli miniatürləri aktivləşdir",
                     "longPress": "Uzun basma əməliyyatlarını aktivləşdir",
                     "shorts": "Qısa videoları aktivləşdir",
                     "videoPreviews": "Video önbaxışlarını aktivləşdir",
-                    "ttWelcomeMsg": "TizenTube salamlama mesajını göstər",
-                    "guestSignInReminder": "Qonağa giriş xatırlatmasını göstər",
                     "reloadHomeOnStartup": "Başlanğıcda əsas səhifəni yenidən yüklə"
                 }
             },
@@ -84,8 +69,7 @@
                             "showSuperThxBtn": "Böyük təşəkkür düyməsini göstər",
                             "showAIAskBtn": "Sual ver düyməsini göstər",
                             "showSpeedCtrlBtn": "Sürət idarəsi düyməsini göstər",
-                            "addMPBtn": "Kiçik pleyer düyməsini göstər",
-                            "swapMPWithPIP": "Kiçik pleyer düyməsini PiP düyməsi ilə əvəz et"
+                            "addMPBtn": "Kiçik pleyer düyməsini göstər"
                         }
                     },
                     "preferredVideoQuality": {
@@ -96,16 +80,11 @@
                         "title": "Sürət dəyişmə addımı",
                         "subtitle": "Video oxutma sürətinin dəyişmə addımını təyin et"
                     },
-                    "preferredVideoCodec": {
-                        "title": "Üstün tutulan video kodeki",
-                        "subtitle": "Oxutma üçün üstün tutulan video kodekini seç"
-                    },
                     "afr": "Avtomatik kadr tezliyi",
                     "afrPauseDuration": {
                         "title": "Avtomatik kadr tezliyi fasiləsi",
                         "subtitle": "Kadr tezliyi dəyişərkən oxutma fasiləsini saniyə ilə təyin et"
                     },
-                    "codecAny": "İstənilən",
                     "qualityAuto": "Avtomatik",
                     "hideRelatedVideosPlayer": "Əlaqəli videoları gizlət"
                 }
@@ -129,20 +108,6 @@
                                 "subtitle": "Baxılmış videoları gizlətmək üçün faiz həddini təyin et"
                             },
                             "setPagesToHideWatchedVideos": "Baxılmış videoların gizlədiləcəyi səhifələri seç"
-                        }
-                    },
-                    "screenDimming": {
-                        "title": "Ekranın qaraldılması",
-                        "options": {
-                            "enableScreenDimming": "Ekranın qaraldılmasını aktivləşdir",
-                            "dimmingTimeout": {
-                                "title": "Qaralma gecikməsi",
-                                "subtitle": "Ekran qaralanadək fəaliyyətsizlik müddətini saniyə ilə təyin et"
-                            },
-                            "dimmingOpacity": {
-                                "title": "Qaralma səviyyəsi",
-                                "subtitle": "Ekranın qaralma səviyyəsini təyin et"
-                            }
                         }
                     },
                     "disableSidebarContents": {
@@ -251,10 +216,6 @@
                 "6": "- GitHub Sponsors: https://github.com/sponsors/reisxd"
             }
         }
-    },
-    "welcomeMsg": {
-        "title": "OunceTube tətbiqinə xoş gəlmisən",
-        "subtitle": "Parametrlərə keç və “OunceTube parametrləri” bölməsini seç."
     },
     "sponsorblock": {
         "segments": {

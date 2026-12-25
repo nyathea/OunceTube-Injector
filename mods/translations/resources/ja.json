@@ -6,11 +6,7 @@
         "options": {
             "socialMedia": {
                 "title": "ソーシャルメディアのリンク",
-                "qrCodeScanMessage": "以下の QR コードをスキャンすると {{name}} のページにアクセスできます。",
-                "announcements": "お知らせ",
-                "group": "グループ",
-                "website": "ウェブサイト",
-                "githubSponsors": "GitHub Sponsors"
+                "qrCodeScanMessage": "以下の QR コードをスキャンすると {{name}} のページにアクセスできます。"
             },
             "adBlock": "広告をブロックする",
             "sponsorblock": {
@@ -46,21 +42,10 @@
                     "endScreenCards": "動画終了時のカードを非表示にする",
                     "youThereRenderer": "「続きを視聴しますか？」のリマインダーを有効にする",
                     "paidPromoOverlay": "「プロモーションを含みます」のオーバーレイを有効にする",
-                    "whosWatching": {
-                        "title": "ユーザー選択メニュー",
-                        "options": {
-                            "enableWW": "ユーザー選択メニューを有効にする",
-                            "permaEnableWW": "ユーザー選択メニューを常に有効にする",
-                            "enableWWOnExit": "アプリ終了時にユーザー選択メニューの表示を有効にする"
-                        }
-                    },
-                    "fixUI": "UI の修正",
                     "hqThumbnails": "高画質なサムネイルを有効にする",
                     "longPress": "長押し時のアクションを有効にする",
                     "shorts": "ショートを有効にする",
                     "videoPreviews": "動画のプレビューを有効にする",
-                    "ttWelcomeMsg": "TT のようこそメッセージを表示する",
-                    "guestSignInReminder": "ゲストログインのリマインダーを表示する",
                     "reloadHomeOnStartup": "起動時にホームを再読み込みする"
                 }
             },
@@ -84,8 +69,7 @@
                             "showSuperThxBtn": "Super Thanks ボタンを表示する",
                             "showAIAskBtn": "質問するボタンを表示する",
                             "showSpeedCtrlBtn": "再生速度ボタンを表示する",
-                            "addMPBtn": "ミニプレーヤーボタンを表示する",
-                            "swapMPWithPIP": "ミニプレーヤーボタンを PiP ボタンに置き換える"
+                            "addMPBtn": "ミニプレーヤーボタンを表示する"
                         }
                     },
                     "preferredVideoQuality": {
@@ -96,16 +80,11 @@
                         "title": "速度の増分幅の設定",
                         "subtitle": "動画再生の速度調整の増分幅を設定します"
                     },
-                    "preferredVideoCodec": {
-                        "title": "優先する動画のコーデック",
-                        "subtitle": "動画再生で優先するコーデックを選択してください"
-                    },
                     "afr": "自動フレームレート",
                     "afrPauseDuration": {
                         "title": "自動フレームレート時の一時停止の長さ",
                         "subtitle": "フレームレートの調整時で動画再生を一時停止する時間 (秒単位) を設定します"
                     },
-                    "codecAny": "選択する",
                     "qualityAuto": "自動",
                     "hideRelatedVideosPlayer": "関連動画を非表示にする"
                 }
@@ -129,20 +108,6 @@
                                 "subtitle": "視聴した動画を非表示にする割合のしきい値を設定します"
                             },
                             "setPagesToHideWatchedVideos": "視聴した動画を非表示にするページを設定する"
-                        }
-                    },
-                    "screenDimming": {
-                        "title": "画面の減光",
-                        "options": {
-                            "enableScreenDimming": "画面の減光を有効にする",
-                            "dimmingTimeout": {
-                                "title": "減光までのタイムアウト",
-                                "subtitle": "画面を減光するまでの無操作時間 (秒単位) を設定します"
-                            },
-                            "dimmingOpacity": {
-                                "title": "減光の不透明度",
-                                "subtitle": "画面を減光する際の不透明度を設定します"
-                            }
                         }
                     },
                     "disableSidebarContents": {
@@ -251,10 +216,6 @@
                 "6": "- GitHub Sponsors: https://github.com/sponsors/reisxd"
             }
         }
-    },
-    "welcomeMsg": {
-        "title": "OunceTube へようこそ",
-        "subtitle": "設定画面から「OunceTube の設定」を選択して設定を行ってください。"
     },
     "sponsorblock": {
         "segments": {

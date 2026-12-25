@@ -6,11 +6,7 @@
         "options": {
             "socialMedia": {
                 "title": "Sosiaalisen median linkit",
-                "qrCodeScanMessage": "Voit vierailla sivulla {{name}} skannaamalla alla olevan QR-koodin.",
-                "announcements": "Announcements",
-                "group": "Group",
-                "website": "Website",
-                "githubSponsors": "GitHub Sponsors"
+                "qrCodeScanMessage": "Voit vierailla sivulla {{name}} skannaamalla alla olevan QR-koodin."
             },
             "adBlock": "Mainosten esto",
             "sponsorblock": {
@@ -46,21 +42,10 @@
                     "endScreenCards": "Piilota loppuruudun kortit",
                     "youThereRenderer": "Ota 'Katseletko yhä?' -näkymä käyttöön",
                     "paidPromoOverlay": "Ota 'Sisältää maksettua mainontaa' -ilmoitus käyttöön",
-                    "whosWatching": {
-                        "title": "Kuka katsoo -valikko",
-                        "options": {
-                            "enableWW": "Ota Kuka katsoo -valikko käyttöön",
-                            "permaEnableWW": "Ota Kuka katsoo -valikko pysyvästi käyttöön",
-                            "enableWWOnExit": "Ota Kuka katsoo -valikko käyttöön sovelluksesta poistuttaessa"
-                        }
-                    },
-                    "fixUI": "Korjaa käyttöliittymä",
                     "hqThumbnails": "Ota korkealaatuiset pikkukuvat käyttöön",
                     "longPress": "Ota pitkän painalluksen toiminnot käyttöön",
                     "shorts": "Ota Shorts käyttöön",
                     "videoPreviews": "Ota videon esikatselut käyttöön",
-                    "ttWelcomeMsg": "Näytä TT-tervetuloviesti",
-                    "guestSignInReminder": "Näytä vieraskirjautumisen muistutus",
                     "reloadHomeOnStartup": "Lataa etusivu uudelleen käynnistyksessä"
                 }
             },
@@ -84,8 +69,7 @@
                             "showSuperThxBtn": "Näytä Super Thanks -painike",
                             "showSpeedCtrlBtn": "Näytä nopeudensäätöpainike",
                             "showAIAskBtn": "Show Ask Button",
-                            "addMPBtn": "Show Mini Player Button",
-                            "swapMPWithPIP": "Swap Mini Player Button with PiP Button"
+                            "addMPBtn": "Show Mini Player Button"
                         }
                     },
                     "preferredVideoQuality": {
@@ -96,16 +80,11 @@
                         "title": "Nopeusasetusten portaat",
                         "subtitle": "Aseta videon toistonopeuden säätöaskeleet"
                     },
-                    "preferredVideoCodec": {
-                        "title": "Ensisijainen videokoodekki",
-                        "subtitle": "Valitse toistolle ensisijainen videokoodekki"
-                    },
                     "afr": "Automaattinen kuvataajuus",
                     "afrPauseDuration": {
                         "title": "Automaattisen kuvataajuuden tauon kesto",
                         "subtitle": "Aseta kesto (sekunteina), jonka ajaksi videon toisto keskeytetään kuvataajuutta säädettäessä"
                     },
-                    "codecAny": "Any",
                     "qualityAuto": "Auto",
                     "hideRelatedVideosPlayer": "Hide Related Videos"
                 }
@@ -123,20 +102,6 @@
                                 "subtitle": "Aseta prosenttiraja, jonka jälkeen katsotut videot piilotetaan"
                             },
                             "setPagesToHideWatchedVideos": "Valitse sivut, joilla katsotut videot piilotetaan"
-                        }
-                    },
-                    "screenDimming": {
-                        "title": "Näytön himmennys",
-                        "options": {
-                            "enableScreenDimming": "Ota näytön himmennys käyttöön",
-                            "dimmingTimeout": {
-                                "title": "Himmennyksen aikakatkaisu",
-                                "subtitle": "Aseta toimettomuuden aikakatkaisu (sekunteina), jonka jälkeen näyttö himmennetään"
-                            },
-                            "dimmingOpacity": {
-                                "title": "Himmennyksen peittävyys",
-                                "subtitle": "Aseta näytön himmennyksen peittävyystaso"
-                            }
                         }
                     },
                     "disableSidebarContents": {
@@ -251,10 +216,6 @@
                 "6": "- GitHub Sponsors: https://github.com/sponsors/reisxd"
             }
         }
-    },
-    "welcomeMsg": {
-        "title": "Tervetuloa OunceTubeen",
-        "subtitle": "Siirry asetuksiin ja avaa OunceTube-asetukset."
     },
     "sponsorblock": {
         "segments": {

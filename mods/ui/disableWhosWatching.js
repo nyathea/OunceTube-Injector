@@ -1,50 +1,14 @@
-import { configChangeEmitter, configRead } from '../config.js';
-
-configChangeEmitter.addEventListener('configChange', (event) => {
-    const { key, value } = event.detail;
-    if (key === 'enableWhoIsWatchingMenu') {
-        disableWhosWatching(value);
+// YouTube decides when it asks who is watching. TizenTube hid that by saving that
+// it was shown a week from now, which would still count until then.
+try {
+    const KEY = 'yt.leanback.default::recurring_actions';
+    const actions = JSON.parse(localStorage[KEY]), now = Date.now();
+    let changed = false;
+    for (const name of ['startup-screen-account-selector-with-guest', 'whos_watching_fullscreen_zero_accounts', 'startup-screen-signed-out-welcome-back']) {
+        const action = actions.data.data[name];
+        if (!action || !(action.lastFired > now)) continue;
+        action.lastFired = now;
+        changed = true;
     }
-});
-
-let interval;
-
-function disableWhosWatching(value) {
-    const LeanbackRecurringActions = JSON.parse(localStorage['yt.leanback.default::recurring_actions']);
-    const shouldPermanentlyEnable = configRead('permanentlyEnableWhoIsWatchingMenu');
-    const date = new Date();
-    if (!value) {
-        // Setting it after 7 days should be enough, as it'll get executed every time the app launches.
-        date.setDate(date.getDate() + 7);
-        LeanbackRecurringActions.data.data["startup-screen-account-selector-with-guest"] && 
-            (LeanbackRecurringActions.data.data["startup-screen-account-selector-with-guest"].lastFired = date.getTime());
-        LeanbackRecurringActions.data.data.whos_watching_fullscreen_zero_accounts.lastFired = date.getTime();
-        LeanbackRecurringActions.data.data["startup-screen-signed-out-welcome-back"] && 
-            (LeanbackRecurringActions.data.data["startup-screen-signed-out-welcome-back"].lastFired = date.getTime());
-        localStorage['yt.leanback.default::recurring_actions'] = JSON.stringify(LeanbackRecurringActions);
-    } else {
-        // Do nothing if the last fired action is less than 2 hours ago.
-        if (date.getTime() - LeanbackRecurringActions.data.data["startup-screen-account-selector-with-guest"]?.lastFired > 0 && date.getTime() - LeanbackRecurringActions.data.data["startup-screen-account-selector-with-guest"]?.lastFired < 2 * 60 * 60 * 1000
-        && !shouldPermanentlyEnable) {
-            return;
-        }
-        function setActions() {
-            LeanbackRecurringActions.data.data["startup-screen-account-selector-with-guest"] && 
-                (LeanbackRecurringActions.data.data["startup-screen-account-selector-with-guest"].lastFired = date.getTime());
-            LeanbackRecurringActions.data.data.whos_watching_fullscreen_zero_accounts.lastFired = date.getTime();
-            LeanbackRecurringActions.data.data["startup-screen-signed-out-welcome-back"] &&
-                (LeanbackRecurringActions.data.data["startup-screen-signed-out-welcome-back"].lastFired = date.getTime());
-            localStorage['yt.leanback.default::recurring_actions'] = JSON.stringify(LeanbackRecurringActions);
-        }
-        setActions();
-        if (shouldPermanentlyEnable) {
-            date.setDate(date.getDate() - 7);
-            setActions();
-            interval = setInterval(setActions, 60 * 1000);
-        } else if (interval) clearInterval(interval);
-    }
-}
-
-// On the first start YouTube has not stored what this reads, and the error would
-// stop all that comes after it.
-try { disableWhosWatching(configRead('enableWhoIsWatchingMenu')); } catch (e) { console.info('TizenTube: no startup screens stored yet'); }
+    if (changed) localStorage[KEY] = JSON.stringify(actions);
+} catch (e) { /* On the first start nothing is stored yet. */ }

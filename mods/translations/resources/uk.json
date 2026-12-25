@@ -6,11 +6,7 @@
         "options": {
             "socialMedia": {
                 "title": "Посилання",
-                "qrCodeScanMessage": "Ви можете перейти на сторінку {{name}}, відсканувавши QR-код нижче.",
-                "announcements": "Оголошення",
-                "group": "Група",
-                "website": "Вебсайт",
-                "githubSponsors": "GitHub Sponsors"
+                "qrCodeScanMessage": "Ви можете перейти на сторінку {{name}}, відсканувавши QR-код нижче."
             },
             "adBlock": "Блокування реклами",
             "sponsorblock": {
@@ -46,21 +42,10 @@
                     "endScreenCards": "Приховати картки наприкінці відео",
                     "youThereRenderer": "Увімкнути повідомлення «Ви ще дивитеся?»",
                     "paidPromoOverlay": "Показувати позначку «Містить рекламу»",
-                    "whosWatching": {
-                        "title": "Меню «Хто дивиться?»",
-                        "options": {
-                            "enableWW": "Увімкнути меню «Хто дивиться?»",
-                            "permaEnableWW": "Завжди вмикати меню «Хто дивиться?»",
-                            "enableWWOnExit": "Показувати меню «Хто дивиться?» під час виходу"
-                        }
-                    },
-                    "fixUI": "Виправлення інтерфейсу",
                     "hqThumbnails": "Мініатюри високої якості",
                     "longPress": "Тривале натискання",
                     "shorts": "Shorts",
                     "videoPreviews": "Попередній перегляд відео",
-                    "ttWelcomeMsg": "Вітальне повідомлення",
-                    "guestSignInReminder": "Нагадування про гостьовий вхід",
                     "reloadHomeOnStartup": "Оновлювати головну при запуску"
                 }
             },
@@ -84,8 +69,7 @@
                             "showSuperThxBtn": "Кнопка Super Thanks",
                             "showAIAskBtn": "Кнопка «Запитати ШІ»",
                             "showSpeedCtrlBtn": "Кнопка «Швидкість»",
-                            "addMPBtn": "Кнопка мініплеєра",
-                            "swapMPWithPIP": "Замінити мініплеєр на PiP"
+                            "addMPBtn": "Кнопка мініплеєра"
                         }
                     },
                     "preferredVideoQuality": {
@@ -96,16 +80,11 @@
                         "title": "Крок зміни швидкості",
                         "subtitle": "Виберіть крок зміни швидкості відтворення"
                     },
-                    "preferredVideoCodec": {
-                        "title": "Відеокодек",
-                        "subtitle": "Виберіть бажаний відеокодек"
-                    },
                     "afr": "Auto Frame Rate",
                     "afrPauseDuration": {
                         "title": "Пауза Auto Frame Rate",
                         "subtitle": "Встановіть тривалість паузи відтворення (у секундах) під час зміни частоти кадрів"
                     },
-                    "codecAny": "Будь-який",
                     "qualityAuto": "Авто",
                     "hideRelatedVideosPlayer": "Приховувати схожі відео"
                 }
@@ -129,20 +108,6 @@
                                 "subtitle": "Виберіть відсоток перегляду, після якого відео приховуватиметься"
                             },
                             "setPagesToHideWatchedVideos": "Де приховувати переглянуті відео"
-                        }
-                    },
-                    "screenDimming": {
-                        "title": "Затемнення екрана",
-                        "options": {
-                            "enableScreenDimming": "Затемнення екрана",
-                            "dimmingTimeout": {
-                                "title": "Затримка затемнення",
-                                "subtitle": "Встановіть час бездіяльності (у секундах), після якого екран затемнюється"
-                            },
-                            "dimmingOpacity": {
-                                "title": "Рівень затемнення",
-                                "subtitle": "Виберіть рівень затемнення"
-                            }
                         }
                     },
                     "disableSidebarContents": {
@@ -251,10 +216,6 @@
                 "6": "- GitHub Sponsors: https://github.com/sponsors/reisxd"
             }
         }
-    },
-    "welcomeMsg": {
-        "title": "Ласкаво просимо до OunceTube",
-        "subtitle": "Перейдіть у налаштування та натисніть «Налаштування OunceTube»."
     },
     "sponsorblock": {
         "segments": {

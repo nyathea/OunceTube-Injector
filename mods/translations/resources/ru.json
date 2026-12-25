@@ -6,11 +6,7 @@
         "options": {
             "socialMedia": {
                 "title": "Ссылки",
-                "qrCodeScanMessage": "Вы можете перейти на страницу {{name}} отсканировав QR-код ниже.",
-                "announcements": "Объявления",
-                "group": "Группа",
-                "website": "Вебсайт",
-                "githubSponsors": "Спонсоры GitHub"
+                "qrCodeScanMessage": "Вы можете перейти на страницу {{name}} отсканировав QR-код ниже."
             },
             "adBlock": "Блокировка рекламы",
             "sponsorblock": {
@@ -46,21 +42,10 @@
                     "endScreenCards": "Скрыть карточки в конце видео",
                     "youThereRenderer": "Включить сообщение «Вы ещё смотрите?»",
                     "paidPromoOverlay": "Включить сообщение «Содержит рекламу»",
-                    "whosWatching": {
-                        "title": "Меню «Кто смотрит?»",
-                        "options": {
-                            "enableWW": "Включить меню «Кто смотрит»",
-                            "permaEnableWW": "Всегда включать меню «Кто смотрит»",
-                            "enableWWOnExit": "Показывать меню «Кто смотрит» при выходе"
-                        }
-                    },
-                    "fixUI": "Исправить интерфейс",
                     "hqThumbnails": "Включить миниатюры HD",
                     "longPress": "Долгое нажатие",
                     "shorts": "Shorts",
                     "videoPreviews": "Предпросмотр видео",
-                    "ttWelcomeMsg": "Приветственное сообщение",
-                    "guestSignInReminder": "Напоминания о гостевом входе",
                     "reloadHomeOnStartup": "Обновлять главную при запуске"
                 }
             },
@@ -84,8 +69,7 @@
                             "showSuperThxBtn": "Кнопка Супер Спасибо",
                             "showAIAskBtn": "Показать кнопку Gemini",
                             "showSpeedCtrlBtn": "Кнопка скорости",
-                            "addMPBtn": "Отображать мини-плеер",
-                            "swapMPWithPIP": "Заменить мини-плеер на PiP"
+                            "addMPBtn": "Отображать мини-плеер"
                         }
                     },
                     "preferredVideoQuality": {
@@ -96,16 +80,11 @@
                         "title": "Шаг изменения скорости",
                         "subtitle": "Установите шаг изменения скорости для регулировки скорости воспроизведения"
                     },
-                    "preferredVideoCodec": {
-                        "title": "Предпочтительный кодек",
-                        "subtitle": "Выберите предпочитаемый видеокодек"
-                    },
                     "afr": "Auto Frame Rate",
                     "afrPauseDuration": {
                         "title": "Пауза Auto Frame Rate",
                         "subtitle": "Установите длительность (в секундах) паузы воспроизведения при изменении частоты кадров"
                     },
-                    "codecAny": "Любой",
                     "qualityAuto": "Авто",
                     "hideRelatedVideosPlayer": "Скрывать похожие видео"
                 }
@@ -123,20 +102,6 @@
                                 "subtitle": "Укажите процент, после которого видео будет скрываться"
                             },
                             "setPagesToHideWatchedVideos": "Где скрывать просмотренные"
-                        }
-                    },
-                    "screenDimming": {
-                        "title": "Затемнение экрана",
-                        "options": {
-                            "enableScreenDimming": "Включить затемнение экрана",
-                            "dimmingTimeout": {
-                                "title": "Задержка затемнения",
-                                "subtitle": "Установите время бездействия (в секундах), после которого экран затемняется"
-                            },
-                            "dimmingOpacity": {
-                                "title": "Прозрачность затемнения",
-                                "subtitle": "Установите уровень затемнения экрана"
-                            }
                         }
                     },
                     "disableSidebarContents": {
@@ -251,10 +216,6 @@
                 "6": "- Спонсоры GitHub: https://github.com/sponsors/reisxd"
             }
         }
-    },
-    "welcomeMsg": {
-        "title": "Добро пожаловать в OunceTube",
-        "subtitle": "Перейдите в настройки и нажмите «Настройки OunceTube»."
     },
     "sponsorblock": {
         "segments": {

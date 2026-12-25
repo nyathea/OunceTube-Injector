@@ -4,8 +4,11 @@ This is [TizenTube](https://github.com/reisxd/TizenTube) by Reis Can and contrib
 [OunceTube](https://github.com/nyathea/ouncetube), YouTube for the Switch 2. OunceTube builds `mods` and
 runs it in YouTube's page. What is different since TizenTube 1.15.2:
 
-- The settings are OunceTube's: highest quality when docked and sound delay are in Video Player Settings,
+- The settings are OunceTube's: highest quality when docked is in Video Player Settings,
   in place of Preferred Video Quality, and JIT is in Miscellaneous Settings.
+- Settings that do nothing good on a Switch 2 are gone: Screen Dimming, Fix UI, Who's Watching Menu (YouTube
+  decides when it asks), Preferred Video Codec, the welcome message, the
+  sign-in reminder, and Picture-in-Picture in place of the mini player.
 - It tells about new versions of OunceTube, and shows how installing one goes.
 - \+ asks before OunceTube closes.
 - DeArrow works, without titles or thumbnails that change in front of you. It is off at first.

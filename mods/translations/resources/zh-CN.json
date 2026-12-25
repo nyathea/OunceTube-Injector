@@ -6,11 +6,7 @@
         "options": {
             "socialMedia": {
                 "title": "社交媒体链接",
-                "qrCodeScanMessage": "您可以扫描下方二维码访问 {{name}} 页面。",
-                "announcements": "公告",
-                "group": "群组",
-                "website": "网站",
-                "githubSponsors": "GitHub Sponsors"
+                "qrCodeScanMessage": "您可以扫描下方二维码访问 {{name}} 页面。"
             },
             "adBlock": "广告拦截",
             "sponsorblock": {
@@ -46,21 +42,10 @@
                     "endScreenCards": "隐藏片尾卡片",
                     "youThereRenderer": "启用“您还在观看吗？”提示",
                     "paidPromoOverlay": "启用“包含付费推广”提示",
-                    "whosWatching": {
-                        "title": "“谁在观看”菜单",
-                        "options": {
-                            "enableWW": "启用“谁在观看”菜单",
-                            "permaEnableWW": "永久启用“谁在观看”菜单",
-                            "enableWWOnExit": "退出应用时启用“谁在观看”菜单"
-                        }
-                    },
-                    "fixUI": "修复界面",
                     "hqThumbnails": "启用高清缩略图",
                     "longPress": "启用长按操作",
                     "shorts": "启用 Shorts",
                     "videoPreviews": "启用视频预览",
-                    "ttWelcomeMsg": "显示 TizenTube 欢迎消息",
-                    "guestSignInReminder": "显示访客登录提醒",
                     "reloadHomeOnStartup": "启动时重新加载首页"
                 }
             },
@@ -84,8 +69,7 @@
                             "showSuperThxBtn": "显示超级感谢按钮",
                             "showAIAskBtn": "显示提问按钮",
                             "showSpeedCtrlBtn": "显示速度按钮",
-                            "addMPBtn": "显示迷你播放器按钮",
-                            "swapMPWithPIP": "将迷你播放器按钮替换为画中画按钮"
+                            "addMPBtn": "显示迷你播放器按钮"
                         }
                     },
                     "preferredVideoQuality": {
@@ -96,16 +80,11 @@
                         "title": "播放速度调节步长",
                         "subtitle": "设置每次调整视频播放速度的幅度"
                     },
-                    "preferredVideoCodec": {
-                        "title": "首选视频编码格式",
-                        "subtitle": "选择播放时优先使用的视频编码格式"
-                    },
                     "afr": "自动帧率",
                     "afrPauseDuration": {
                         "title": "自动帧率暂停时长",
                         "subtitle": "设置调整帧率时暂停视频播放的时长（秒）"
                     },
-                    "codecAny": "不限",
                     "qualityAuto": "自动",
                     "hideRelatedVideosPlayer": "隐藏相关视频"
                 }
@@ -129,20 +108,6 @@
                                 "subtitle": "设置隐藏视频所需达到的观看进度百分比"
                             },
                             "setPagesToHideWatchedVideos": "设置隐藏已观看视频的页面"
-                        }
-                    },
-                    "screenDimming": {
-                        "title": "屏幕调暗",
-                        "options": {
-                            "enableScreenDimming": "启用屏幕调暗",
-                            "dimmingTimeout": {
-                                "title": "调暗等待时间",
-                                "subtitle": "设置无操作多久后调暗屏幕（秒）"
-                            },
-                            "dimmingOpacity": {
-                                "title": "调暗遮罩不透明度",
-                                "subtitle": "设置屏幕调暗遮罩的不透明度"
-                            }
                         }
                     },
                     "disableSidebarContents": {
@@ -251,10 +216,6 @@
                 "6": "- GitHub Sponsors: https://github.com/sponsors/reisxd"
             }
         }
-    },
-    "welcomeMsg": {
-        "title": "欢迎使用 OunceTube",
-        "subtitle": "请前往设置，点击“OunceTube 设置”进行配置。"
     },
     "sponsorblock": {
         "segments": {

@@ -7,11 +7,7 @@
         "options": {
             "socialMedia": {
                 "title": "Liên kết mạng xã hội",
-                "qrCodeScanMessage": "Bạn có thể truy cập {{name}} của TizenTube bằng cách quét mã QR bên dưới.",
-                "announcements": "Thông báo",
-                "group": "Nhóm",
-                "website": "Trang chủ",
-                "githubSponsors": "Tài trợ ở GitHub"
+                "qrCodeScanMessage": "Bạn có thể truy cập {{name}} của TizenTube bằng cách quét mã QR bên dưới."
             },
             "adBlock": "Chặn quảng cáo",
             "sponsorblock": {
@@ -47,21 +43,10 @@
                     "endScreenCards": "Ẩn thẻ màn hình kết thúc",
                     "youThereRenderer": "Bật thông báo 'Video đã tạm dừng. Tiếp tục xem?'",
                     "paidPromoOverlay": "Bật lớp phủ 'Chứa nội dung được trả tiền để quảng cáo'",
-                    "whosWatching": {
-                        "title": "Menu ai đang xem",
-                        "options": {
-                            "enableWW": "Bật menu ai đang xem",
-                            "permaEnableWW": "Luôn bật menu ai đang xem",
-                            "enableWWOnExit": "Bật menu ai đang xem khi thoát ứng dụng"
-                        }
-                    },
-                    "fixUI": "Sửa lỗi giao diện",
                     "hqThumbnails": "Bật hình thu nhỏ chất lượng cao",
                     "longPress": "Bật thao tác nhấn giữ",
                     "shorts": "Bật Shorts",
                     "videoPreviews": "Bật tính năng xem trước video",
-                    "ttWelcomeMsg": "Hiển thị thông báo chào mừng TizenTube",
-                    "guestSignInReminder": "Hiển thị nhắc nhở đăng nhập cho chế độ khách",
                     "reloadHomeOnStartup": "Tải lại trang chủ khi khởi động"
                 }
             },
@@ -85,8 +70,7 @@
                             "showSuperThxBtn": "Hiển thị nút Super Thanks",
                             "showAIAskBtn": "Hiển thị nút Đặt câu hỏi",
                             "showSpeedCtrlBtn": "Hiển thị nút Điều khiển tốc độ",
-                            "addMPBtn": "Hiển thị nút Trình phát nhỏ",
-                            "swapMPWithPIP": "Đổi nút Trình phát nhỏ thành Picture-In-Picture"
+                            "addMPBtn": "Hiển thị nút Trình phát nhỏ"
                         }
                     },
                     "preferredVideoQuality": {
@@ -97,16 +81,11 @@
                         "title": "Mức tăng cài đặt tốc độ",
                         "subtitle": "Đặt mức tăng tốc độ để điều chỉnh tốc độ phát video"
                     },
-                    "preferredVideoCodec": {
-                        "title": "Bộ giải mã ưu tiên",
-                        "subtitle": "Bộ giải mã sẽ được dùng khi bắt đầu xem video"
-                    },
                     "afr": "Tốc độ khung hình tự động (AFR)",
                     "afrPauseDuration": {
                         "title": "Thời gian tạm dừng AFR",
                         "subtitle": "Đặt thời gian (tính bằng giây) để tạm dừng phát video khi điều chỉnh tốc độ khung hình"
                     },
-                    "codecAny": "Bất kỳ",
                     "qualityAuto": "Tự động",
                     "hideRelatedVideosPlayer": "Ẩn những video có liên quan"
                 }
@@ -124,20 +103,6 @@
                                 "subtitle": "Đặt ngưỡng phần trăm để ẩn các video đã xem"
                             },
                             "setPagesToHideWatchedVideos": "Đặt các trang sẽ ẩn video đã xem"
-                        }
-                    },
-                    "screenDimming": {
-                        "title": "Làm mờ màn hình",
-                        "options": {
-                            "enableScreenDimming": "Bật làm mờ màn hình",
-                            "dimmingTimeout": {
-                                "title": "Thời gian chờ làm mờ",
-                                "subtitle": "Đặt thời gian không hoạt động (tính bằng giây) trước khi màn hình mờ đi"
-                            },
-                            "dimmingOpacity": {
-                                "title": "Độ mờ của màn hình",
-                                "subtitle": "Đặt mức độ mờ cho màn hình"
-                            }
                         }
                     },
                     "disableSidebarContents": {
@@ -252,10 +217,6 @@
                 "6": "- GitHub Sponsors: https://github.com/sponsors/reisxd"
             }
         }
-    },
-    "welcomeMsg": {
-        "title": "Chào mừng đến với OunceTube",
-        "subtitle": "Vào mục Cài đặt và nhấp vào Cài đặt OunceTube để tùy chỉnh."
     },
     "sponsorblock": {
         "segments": {
