@@ -3,6 +3,7 @@ import { enablePip } from './features/pictureInPicture.js';
 import modernUI, { optionShow } from './ui/settings.js';
 import ounceTube from './ui/ounceTube.js';
 import { exitNow } from './ui/exitPrompt.js';
+import ounceTubeUpdate from './ui/update.js';
 import { speedSettings } from './ui/speedUI.js';
 import { showToast, buttonItem, showModal, QrCodeRenderer, overlayPanelItemListRenderer, overlayMessageRenderer } from './ui/ytUI.js';
 import checkForUpdates from './features/updater.js';
@@ -216,6 +217,9 @@ function customAction(action, parameters) {
             break;
         case 'OUNCETUBE':
             ounceTube(parameters);
+            break;
+        case 'OUNCETUBE_UPDATE':
+            ounceTubeUpdate(parameters);
             break;
         case 'OUNCETUBE_EXIT':
             exitNow();

@@ -3,6 +3,7 @@ import { showModal, buttonItem, overlayPanelItemListRenderer, scrollPaneRenderer
 import qrImage from './qrImage.js';
 import { t } from 'i18next';
 import { ounceTubeValues, ounceTubeRow } from './ounceTube.js';
+import { updateRow } from './update.js';
 import resolveCommand from '../resolveCommand.js';
 
 // Each is drawn when its page opens. All at once, before the settings opened, took seconds.
@@ -834,6 +835,8 @@ export default function modernUI(update, parameters) {
         );
         index++;
     }
+    const ownUpdate = updateRow();
+    if (ownUpdate) buttons.push(ownUpdate);
 
     showModal(
         {

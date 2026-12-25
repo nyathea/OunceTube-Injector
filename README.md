@@ -6,6 +6,7 @@ runs it in YouTube's page. What is different since TizenTube 1.15.2:
 
 - The settings are OunceTube's: highest quality when docked and sound delay are in Video Player Settings,
   in place of Preferred Video Quality, and JIT is in Miscellaneous Settings.
+- It tells about new versions of OunceTube, and shows how installing one goes.
 - \+ asks before OunceTube closes.
 - DeArrow works, without titles or thumbnails that change in front of you. It is off at first.
 - QR codes show in Cobalt, and the settings open quickly.
