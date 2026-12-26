@@ -23,6 +23,7 @@ import "./features/captionStylePersistence.js";
 import "./features/updater.js";
 import "./features/pictureInPicture.js";
 import "./features/videoQueuing.js";
+import "./features/backgroundPlay.js";
 import "./features/enableFeatures.js";
 import "./ui/customUI.js";
 import "./ui/customGuideAction.js";

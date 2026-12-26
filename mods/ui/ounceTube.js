@@ -3,6 +3,7 @@
 import { showModal, showToast, buttonItem, overlayPanelItemListRenderer } from './ytUI.js';
 import { optionShow } from './settings.js';
 import resolveCommand from '../resolveCommand.js';
+import { backgroundStatus } from '../features/backgroundPlay.js';
 
 const SERVICE = 'com.nyathea.ouncetube.Settings';
 let service = null;
@@ -32,8 +33,22 @@ const SETTINGS = {
         choices: [['2160', '4K'], ['1440', '1440p'], ['1080', '1080p'], ['720', '720p'], ['480', '480p']]
     },
     '120hz': { title: '120 Hz', icon: 'SLOW_MOTION_VIDEO', subtitle: 'Smoother menus. Needs a restart', restart: true },
+    background_play: { title: 'Background play', icon: 'MUSIC', subtitle: 'The sound goes on in the HOME Menu and after you close OunceTube', done: watchBackground },
+    background_resume: {
+        title: 'When OunceTube opens again', icon: 'PLAY_CIRCLE_FILLED', subtitle: 'If a video plays in the background',
+        choices: [['video', 'Continue the video'], ['mini', 'Continue in the mini player'], ['off', 'Stop the video']]
+    },
     jit: { title: 'JIT', icon: 'SPEEDOMETER', subtitle: 'Needs a restart', restart: true }
 };
+
+// The app puts the background player and the overlay on the SD card, or takes
+// them off it.
+function watchBackground(value) {
+    const { status, message } = backgroundStatus();
+    if (status === 'starting') setTimeout(() => watchBackground(value), 500);
+    else if (status === 'error') showToast('Background play does not work', message);
+    else if (status === 'ready') showToast('Background play is on', 'Its controls are in the Ultrahand menu');
+}
 
 // The row of a setting in the page that optionShow() draws from `page`. One
 // without choices is a checkbox.
@@ -71,4 +86,5 @@ export default function ounceTube({ id, index, page, value }) {
     optionShow(Object.assign({}, page, { selectedIndex: index }), true);
     if (!saved) showToast('OunceTube', 'Could not save this on the SD card. It counts until you exit');
     else if (setting.restart) showToast('OunceTube', 'Start OunceTube again to use this');
+    else if (setting.done) setting.done(value);
 }

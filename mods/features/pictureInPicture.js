@@ -28,9 +28,15 @@ if (document.readyState === 'complete') {
     pipLoad();
 } else window.addEventListener('load', pipLoad);
 
-function enablePip() {
+// Not of the <video>: there the next video can follow in the time of the one before.
+function currentTime() {
+    return Math.floor(document.querySelector('.html5-video-player').getCurrentTime());
+}
+
+// `at` says where to go on once the video is about to load. Without it, where it is now.
+function enablePip(at) {
     if (!PlayerService) return;
-    const timestamp = Math.floor(document.querySelector('video').currentTime);
+    const timestamp = currentTime();
     const videoElement = document.querySelector('video');
 
     const ytlrPlayer = document.querySelector('ytlr-player');
@@ -66,7 +72,7 @@ function enablePip() {
                     observer.disconnect();
 
                     setTimeout(() => {
-                        PlayerService.loadedPlaybackConfig.watchEndpoint.startTimeSeconds = timestamp;
+                        PlayerService.loadedPlaybackConfig.watchEndpoint.startTimeSeconds = at ? at() : timestamp;
                         PlayerService.loadVideo(PlayerService.loadedPlaybackConfig);
                     }, 1000);
                 }
@@ -86,7 +92,7 @@ function enablePip() {
 
 function pipToFullscreen() {
     const { clickTrackingParams, commandMetadata, watchEndpoint } = PlayerService.loadedPlaybackConfig;
-    watchEndpoint.startTimeSeconds = Math.floor(document.querySelector('video').currentTime);
+    watchEndpoint.startTimeSeconds = currentTime();
     const command = {
         clickTrackingParams,
         commandMetadata,

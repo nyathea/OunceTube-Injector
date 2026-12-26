@@ -1,4 +1,5 @@
 /*global navigate*/
+import { isResuming } from '../features/backgroundPlay.js';
 import '../spatial-navigation-polyfill.js';
 import css from './ui.css';
 import { configRead, configWrite } from '../config.js';
@@ -191,7 +192,7 @@ function execute_once_dom_loaded() {
   document.addEventListener('keydown', eventHandler, true);
   document.addEventListener('keypress', eventHandler, true);
   document.addEventListener('keyup', eventHandler, true);
-  if (configRead('reloadHomeOnStartup')) {
+  if (configRead('reloadHomeOnStartup') && !isResuming()) {
     if (configRead('launchToOnStartup')) {
       resolveCommand(JSON.parse(configRead('launchToOnStartup')));
     } else {

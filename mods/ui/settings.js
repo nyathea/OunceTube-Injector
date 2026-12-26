@@ -205,6 +205,8 @@ export default function modernUI(update, parameters) {
             icon: 'SETTINGS',
             value: null,
             options: [
+                { ounceTube: 'background_play' },
+                { ounceTube: 'background_resume' },
                 { ounceTube: 'jit' },
                 {
                     name: t('settings.options.misc.options.endScreenCards'),

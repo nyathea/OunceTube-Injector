@@ -7,6 +7,7 @@ import { findFeedbackToken } from '../utils/innerTubeCalls.js';
 import { PatchSettings } from '../ui/customYTSettings.js';
 import { t } from 'i18next';
 import { relatedVideosHidden, updateRelatedVideos } from '../ui/relatedVideos.js';
+import { backgroundRead, backgroundStart } from './backgroundPlay.js';
 
 /**
  * This is a minimal reimplementation of the following uBlock Origin rule:
@@ -27,6 +28,9 @@ JSON.parse = function () {
       // Handle inline playback without ads
       console.log(r.playbackContext.contentPlaybackContext);
     }
+
+    if (r?.contents?.singleColumnWatchNextResults) backgroundRead(r);
+    if (r?.playerConfig && r.videoDetails) backgroundStart(r);
 
     if (r.adPlacements && adBlockEnabled) {
       r.adPlacements = [];

@@ -3,6 +3,7 @@
 // not work, it closes. See src/loader/exit.cc there.
 import { showModal, buttonItem, overlayPanelItemListRenderer } from './ytUI.js';
 import resolveCommand from '../resolveCommand.js';
+import { backgroundLeave } from '../features/backgroundPlay.js';
 
 const SERVICE = 'com.nyathea.ouncetube.Exit';
 const KEY = 405;
@@ -28,6 +29,7 @@ function isOpen() {
 }
 
 export function exitNow() {
+    backgroundLeave();
     send('exit');
 }
 
